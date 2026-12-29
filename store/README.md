@@ -6,6 +6,10 @@ The **Game Store** in the new DeckDuo build reads [catalog.txt](catalog.txt)
 over HTTPS. Select a game with **W/S**, press **Enter** to inspect and
 **Enter** again to install. Return to **BinDeck** to launch the RAM app.
 The standalone `BD-EN.bin` library does not include Wi-Fi.
+Use **A/D** on the details page to browse screenshots, **Space** to
+view full screen and **Backspace** to return.
+
+[DeckDuo preview on PC · Экраны тестовой сборки на ПК](https://github.com/sanekaleskandrov/BinDeck/blob/main/README.ru.md#deckduo--магазин-игр)
 
 | RAM app | Required files on the card |
 |---|---|
@@ -19,6 +23,10 @@ The standalone `BD-EN.bin` library does not include Wi-Fi.
 клавишами **W/S**, нажми **Enter**, проверь имя и размер файла. Ещё одно
 нажатие **Enter** установит RAM-приложение в `/Firmware`. Для запуска вернись
 в **BinDeck**. В отдельном `BD-EN.bin` магазина нет.
+
+В карточке игры **A/D** переключают скриншоты, **Пробел** открывает кадр
+на весь экран, **Backspace** возвращает назад. Логотипы и снимки трёх игр
+включены в сборку DeckDuo. Для новых игр без иллюстраций есть стандартный значок.
 
 **Signal Grid** работает на пустой карте. Зажги все 25 клеток. **WASD** —
 перемещение, **Enter** переключает клетку и её соседей по вертикали и горизонтали,
