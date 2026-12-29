@@ -68,8 +68,9 @@ Choose **New Game → POSTAL → Medium → Start**. **Enter** skips the diary,
 **WASD** moves, **X** walks, **Space** fires, **M** opens the map and **P** pauses.
 [Watch Home in 53 seconds](https://sanekaleskandrov.github.io/screenshots/#postal).
 
-The store pairs `POSTAL.BIN` with P1M3 maps, visuals, voices and effects.
-Music is not bundled. Matching original `SCRIPT.BIN` and `SOUND.PCM` are reused.
+The store pairs `POSTAL.BIN` with P1M3 maps, visuals, voices, effects and music:
+the complete `SOUND.PCM` is downloaded from GitHub with the game. Compatible local
+`SCRIPT.BIN` and `SOUND.PCM` copies are reused.
 The two `GAME.SAV` sectors are created locally only when the file is absent.
 
 ## Transfer from a PC instead of a data repository
