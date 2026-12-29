@@ -24,6 +24,8 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 
 ## Install without a PC
 
+[Drunken Goddess Reflux 0.3.1](v2/games/PUKEY/) combines card duels and a 3D bar. All ADV assets install without transcoding. The [official catalogue](LIVE.md) supports up to 2 GB of data per game.
+
 [Side Effects 2.0](v2/games/SIDEFX/) is a turn-based 3D duel against a bot. The store installs models, rooms, textures and effects and keeps your `/Games/SFX/STATE.SAV` profile.
 
 [Does Not Commute](v2/games/COMMUTE/) includes 125 trips across eight districts. The store installs models, maps and sound effects while preserving `TRIPS.SAV` and any local `RADIO.PCM`.

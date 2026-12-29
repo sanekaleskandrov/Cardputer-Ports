@@ -2,6 +2,8 @@
 import json
 import re
 import struct
+import subprocess
+import sys
 from pathlib import Path
 
 from PIL import Image, ImageOps
@@ -13,6 +15,40 @@ RESERVED = {'DECKDUO','BINDECK','BD-EN','BRUCE','GD-ADV','GD-SD','GD-EXT',
             'GDADV','FIRMWARE','SA2','VC','P1','B3','ART','CON','AUX','PRN','NUL'}
 HEADER = struct.Struct('<4s29s20s40sB2x')
 GOLD = {'CS16': ('CS1', 25), 'HALFLIFE': ('HL1', 61)}
+NATIVE_LIMIT = 128 * 1024**2
+OFFICIAL_LIMIT = 2_000_000_000  # DeckDuo's decimal catalogue parser
+
+
+def large_files(root, stem, previous, app, parts, data):
+    """V format: existing clients fetch ID.BIN, ID.TXT and ID/NAME at v2/."""
+    directory = root/stem
+    index = root/(stem+'.TXT')
+    binary = root/(stem+'.BIN')
+    if stem in GOLD or stem in {'LIVE','GAMES','INDEX','PLUS','ADV','NATIVE','SOURCES','FORKS','GITHUB','LOCAL'}:
+        raise ValueError(f'{stem}: reserved large-package path')
+    if any(p.is_symlink() for p in (binary,index,directory)):
+        raise ValueError(f'{stem}: unsafe output path')
+    prior = {}
+    if previous and previous[10]=='V':
+        prior[binary] = previous[4]
+        prior[index] = previous[7]
+        if index.exists() and digest(index.read_bytes())==previous[7]:
+            for entry in parse_manifest(index.read_text('ascii')):
+                prior[directory/entry['name']] = entry['sha256']
+    targets = {binary:app, index:parts, **{directory/name:path for name,path in data.items()}}
+    # Refuse collisions with manually maintained files, including old asset banks.
+    for path,source in targets.items():
+        if path.is_symlink():
+            raise ValueError(f'Unsafe output: {path}')
+        if path.exists():
+            current = digest(path.read_bytes())
+            expected = digest(source.read_bytes() if isinstance(source,Path) else source)
+            if current==expected:
+                targets[path] = None  # already present, still eligible for staging
+                continue
+            if current!=prior.get(path):
+                raise ValueError(f'Refusing to overwrite unmanaged file: {path}')
+    return targets
 
 
 def gold_data(stem, parts):
@@ -75,7 +111,7 @@ def artwork(folder, meta, title):
     return result
 
 
-def build(root=ROOT):
+def build(root=ROOT, *, stage=False):
     output = root/'live'
     output.mkdir(exist_ok=True)
     old, old_gold = {}, {}
@@ -95,6 +131,7 @@ def build(root=ROOT):
                 raise ValueError(f'Invalid legacy row: {line}')
             rows[row[0]] = row
     generated = {}
+    large = {}
     gold_rows = {}
     web_games = []
     for folder in sorted((root/'games').iterdir()):
@@ -107,21 +144,26 @@ def build(root=ROOT):
             raise ValueError(f'Symlink in {stem}')
         config = folder/'game.json'
         meta = json.loads(config.read_text('utf8')) if config.exists() else {}
-        if stem in rows:
+        legacy = stem in rows
+        if legacy:
             if (folder/'game.bin').exists() or (folder/'data').exists():
                 raise ValueError(f'{stem} already has a legacy package')
         else:
             app = (folder/'game.bin').read_bytes()
             verify(app)
-            data = {p.name:p.read_bytes() for p in (folder/'data').glob('*')}
-            total = sum(map(len,data.values()))
-            if total>128*1024**2:
-                raise ValueError(f'{stem} exceeds 128 MiB of data')
+            data = {p.name:p for p in (folder/'data').glob('*')}
+            total = sum(p.stat().st_size for p in data.values())
+            if total>OFFICIAL_LIMIT:
+                raise ValueError(f'{stem} exceeds {OFFICIAL_LIMIT} bytes of data')
             parts = manifest(data)
             if parts:
                 generated[stem+'.TXT'] = parts
             pack = digest(parts) if parts else '-'
             previous = old.get(stem)
+            layout = 'N'
+            if total>NATIVE_LIMIT or (previous and previous[10]=='V' and total):
+                large.update(large_files(root,stem,previous,app,parts,data))
+                layout = 'V'
             changed = previous and (previous[4]!=digest(app) or previous[7]!=pack)
             minimum = int(previous[2])+int(changed) if previous else 1
             revision = meta.get('revision',minimum)
@@ -131,7 +173,7 @@ def build(root=ROOT):
             if prior!='-' and (not isinstance(prior,str) or not re.fullmatch('[a-f0-9]{64}',prior)):
                 raise ValueError(f'{stem}: invalid previous image SHA-256')
             rows[stem] = [stem,stem,str(revision),str(len(app)),digest(app),stem if parts else '-',
-                          str(total),pack,prior,'-','N']
+                          str(total),pack,prior,'-',layout]
         row = rows[stem]
         title = meta.get('title',row[1])
         art = artwork(folder,meta,title)
@@ -141,7 +183,7 @@ def build(root=ROOT):
             row[1] = title.upper()
         row.append(digest(art))
         generated[stem+'.ART'] = art
-        if row[10]=='N':
+        if not legacy:
             sd = meta.get('sd','')
             if sd and not re.fullmatch('[A-Z0-9_-]{1,8}',sd):
                 raise ValueError(f'{stem}: invalid local data folder')
@@ -171,12 +213,22 @@ def build(root=ROOT):
     generated['catalog-data.txt'] = ('DECK3\n'+''.join(
         '|'.join(gold_rows.get(stem,row))+'\n' for stem,row in rows.items())).encode('ascii')
     generated['games.json'] = (json.dumps(web_games,ensure_ascii=False,indent=2)+'\n').encode('utf8')
+    for path,source in large.items():
+        if source is None:
+            continue
+        path.parent.mkdir(exist_ok=True)
+        path.write_bytes(source.read_bytes() if isinstance(source,Path) else source)
     for name,data in generated.items():
         if (output/name).is_symlink():
             raise ValueError(name)
         (output/name).write_bytes(data)
+    if stage:
+        # Stage only the exact validated outputs. Root-level BINs are ignored by default.
+        paths = [*(output/name for name in generated), *large]
+        subprocess.run(['git','add','-f','--',*(str(p.relative_to(root)) for p in paths)],
+                       cwd=root,check=True)
     return rows
 
 
 if __name__=='__main__':
-    print('Published games:',', '.join(build()))
+    print('Published games:',', '.join(build(stage='--stage' in sys.argv)))

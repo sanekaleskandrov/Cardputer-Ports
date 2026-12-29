@@ -1,7 +1,10 @@
 *.TXT -text
-*.BIN -text
+*.BIN binary
 *.DAT -text
 *.PAK -text
+*.GFX -text
+*.MAP -text
+*.LVL -text
 *.PCM -text
 *.txt text eol=lf
 *.ART -text

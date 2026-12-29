@@ -26,12 +26,11 @@ jobs:
       - name: Validate RAM images and build the catalogue
         run: |
           python3 -m pip install Pillow==12.1.1
-          python3 store/live.py
-      - name: Publish only generated cards and manifests
+          python3 store/live.py --stage
+      - name: Publish generated catalogue and large-package paths
         run: |
-          git add -- store/v2/live
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh DeckDuo live catalogue" -- store/v2/live
+          git commit -m "Refresh DeckDuo live catalogue"
           git push origin HEAD:main

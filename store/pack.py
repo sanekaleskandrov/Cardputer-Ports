@@ -45,9 +45,13 @@ def data_name(s):
 def manifest(files):
     if len(files)>64:raise ValueError("max 64 data files")
     lines=[]
-    for name,b in sorted(files.items()):
-        if not data_name(name) or not 0<len(b)<=64*1024**2:raise ValueError(name)
-        lines.append(f'{name}|{len(b)}|{digest(b)}|G\n')
+    for name,source in sorted(files.items()):
+        # Official packs can span several hundred MiB. Hash one part at a time.
+        size=source.stat().st_size if isinstance(source,Path) else len(source)
+        if not data_name(name) or not 0<size<=64*1024**2:raise ValueError(name)
+        b=source.read_bytes() if isinstance(source,Path) else source
+        if len(b)!=size:raise ValueError(f'{name} changed during packaging')
+        lines.append(f'{name}|{size}|{digest(b)}|G\n')
     return ''.join(lines).encode()
 
 if __name__=='__main__':

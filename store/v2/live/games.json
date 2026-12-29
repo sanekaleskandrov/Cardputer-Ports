@@ -48,6 +48,18 @@
     "sha": "5d01103987486010ea12ba71272966be439cceb96ed9517e3c5803b2d1c852bf"
   },
   {
+    "id": "PUKEY",
+    "title": "Drunken Goddess Reflux",
+    "sd": "",
+    "shots": [
+      1,
+      2,
+      3
+    ],
+    "cover": true,
+    "sha": "28c01b62a56a61c9a09bb7089d8894ee71e946516ed2041e18943aaf1c7dd72e"
+  },
+  {
     "id": "SIDEFX",
     "title": "Side Effects",
     "sd": "",
