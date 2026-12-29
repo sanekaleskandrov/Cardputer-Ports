@@ -8,6 +8,16 @@ from RAM and stream larger files from a FAT32 microSD.
 
 [Stream Windows games with Remote Play](https://github.com/sanekaleskandrov/BinDeck/tree/main/RemotePlay) · [Install games and textures](store/)
 
+## DeckDuo firmware for M5Stack Cardputer ADV
+
+| Home screen | RAM game library |
+|---|---|
+| [![DeckDuo firmware menu](screens/deckduo/deckduo.png)](https://sanekaleskandrov.github.io/) | [![BinDeck library](screens/deckduo/deck-library.png)](https://sanekaleskandrov.github.io/bindeck/) |
+| **Game Store** | **Remote Play** |
+| [![Browse the store](store/screens/store.png)](store/) | [![Connect to a Windows game](screens/deckduo/remote.png)](https://sanekaleskandrov.github.io/remote-play/) |
+
+Desktop renders of the development build. [Remote Play tab](screens/deckduo/remote-home.png) · [All 28 firmware screenshots](https://sanekaleskandrov.github.io/screenshots/)
+
 ## Game gallery
 
 Select a game to see its screenshots, controls and build notes.
