@@ -2,6 +2,9 @@
 
 **English** · [Русский](README.ru.md) · [All games](../../)
 
+In [DeckDuo](../../store/) press **4**, select FR Legends and press **Enter**
+twice. The store places the RAM image and `FRL217.PAK` together in `/Firmware`.
+
 3D adaptation of build 217 with a software renderer, garage, 12-layer livery
 editor and 16 routes. Convert the assets from your own matching XAPK before
 running `build.py`. Keep `FRL-RAM.bin` and `FRL217.PAK` from the same build

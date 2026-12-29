@@ -20,6 +20,7 @@ __pycache__/
 *.DAT
 !/store/v2/GRID/BOARDS.DAT
 !/store/v2/FRL-RAM/FRL217.PAK
+!/store/v2/WC-RAM/WC169.PAK
 !/store/v2/GD-RAM/ICONS.DAT
 !/store/v2/GD-RAM/RAMDATA.DAT
 *.pcm

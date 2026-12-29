@@ -4,9 +4,8 @@
 
 **Одна установка для программы и ресурсов.** Магазин получает образ и список
 файлов с GitHub, загружает текстуры, модели и эффекты, проверяет их на карте
-и только потом ставит игру. [DeckDuo 0.2.0 beta 3](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.3)
-устанавливает все семь игр с **GitHub**. В beta 1/2 по **R** появится Wheelie Challenge;
-для FR Legends и Geometry Dash нужна beta 3 с поддержкой их папок на карте.
+и только потом ставит игру. [DeckDuo 0.2.0 beta 4](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.4)
+устанавливает все семь игр с **GitHub**, включая обязательный файл `WC169.PAK` для Wheelie Challenge.
 [Скачать доступные файлы](https://sanekaleskandrov.github.io/ru/games/#downloads)
 
 | Каталог | Карточка игры |
@@ -47,7 +46,7 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 | [GTA San Andreas](../SA-State/README.ru.md) | [40 файлов](v2/SA-STATE.TXT) · 1 003 МиБ | `SA-STATE-BinDeck.zip` |
 | [GTA Vice City](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) | [41 файл](v2/VC3D.TXT) · 414 МиБ | `reVC-ADV-BinDeck.zip` и `VC3D-BinDeck-Update.zip` |
 | [Buckshot Roulette 3D](../BR3D-ADV/README.ru.md) | [11 файлов](v2/BRM-RAM.TXT) · 16 МиБ | `BRM-Cardputer-ADV.zip` |
-| [Wheelie Challenge](screens/store-wc.png) | Внутри `WC-RAM.BIN` | ПК не нужен |
+| [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | ПК не нужен |
 | [FR Legends](screens/store-frl.png) | [`/Firmware/FRL217.PAK`](v2/FRL-RAM.TXT) | ПК не нужен |
 | [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` и `RAMDATA.DAT` в `/GDADV`](v2/GD-RAM.TXT) | ПК не нужен |
 
@@ -84,4 +83,4 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 с нужной буквой диска. Храни `/DECKSHOP/LOCAL.TXT` в секрете. Личные сохранения
 и музыкальные треки не передаются.
 
-[Общий каталог](v2/index.txt) · [Дополнение для beta 3](v2/native.txt) · [Игры из форков](v2/forks.txt) · [Как опубликовать игру](COMMUNITY.ru.md)
+[Общий каталог](v2/index.txt) · [Дополнение для beta 4](v2/adv.txt) · [Игры из форков](v2/forks.txt) · [Как опубликовать игру](COMMUNITY.ru.md)

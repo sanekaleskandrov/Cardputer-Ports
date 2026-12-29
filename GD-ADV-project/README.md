@@ -2,11 +2,12 @@
 
 **English** · [Русский](README.ru.md) · [All games](../)
 
-This source snapshot targets ESP32-S3 without PSRAM. The original RAM port
-and the newer integrated DeckDuo development build have different launch paths.
-The images below are desktop test renders.
+In [DeckDuo](../store/) press **4**, select Geometry Dash and press **Enter** twice.
+The store installs `GD-RAM.BIN` in `/Firmware` and both `.DAT` files in `/GDADV`.
+It preserves profiles, levels and optional music. Press **1**, select the game
+and press **Enter** to launch. The current firmware has no integrated level installer.
 
-## In-game level search in DeckDuo
+## Archived desktop prototype: level search
 
 Press **2** on the home screen. **I** opens Saved; press **I** again to search.
 Enter an ID or use **Enter** to type a name. **F** opens filters. Use **W/S**
