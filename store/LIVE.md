@@ -1,0 +1,17 @@
+# Add a game without rebuilding DeckDuo
+
+[Русский](LIVE.ru.md) · [Game folders](v2/games/) · [Build status](https://github.com/sanekaleskandrov/Cardputer-Ports/actions/workflows/live.yml)
+
+Install **DeckDuo 0.2.0 beta 6** or later once. Commit a new folder to `main`, for example `store/v2/games/ORBIT/`. Only `game.bin` is required: a BinDeck-compatible ESP32-S3 RAM image. Use a unique 1–8 character uppercase FAT ID (letters, digits, `-`, `_`, starting with a letter or digit). Eight-character IDs starting with C are reserved for forks.
+
+Optional files:
+
+- `game.json`: `{"title":"Orbit","genre":"Arcade","genre_ru":"Аркада"}`. UTF-8 byte limits are 28, 19 and 39 respectively. The ID is the default title.
+- `icon.png` (square), `cover.png` (16:9) and `1.png`, `2.png`, `3.png` for the gallery. The first shot doubles as the default background. See [GRID](v2/games/GRID/).
+- `data/LEVEL.DAT` and other read-only assets go to `/Games/ORBIT/`; the app becomes `/Firmware/ORBIT.BIN`. Use up to 64 uppercase FAT 8.3 files, each up to 64 MiB, 128 MiB total, with extensions `BIN DAT MAP TXT GFX LVL PAK`. No subfolders or saves. The game creates its own saves. Special paths and raw sector writes need a compatible port.
+
+**DeckDuo live games** validates the package and generates the [catalogue](v2/live/catalog.txt). Keep the ID when updating. App or asset changes bump the revision automatically. Artwork and title changes do not reinstall the game. Do not edit `live/` manually.
+
+Press **4** or **R** inside the store, choose with **W/S**, press **Enter** twice. The catalogue and artwork are cached under `/DECKSHOP/` on microSD. Online startup refreshes installed game cards. **R** on the home screen rescans the card.
+
+Local build: `python -m pip install Pillow==12.1.1` then `python store/live.py` at the repository root.

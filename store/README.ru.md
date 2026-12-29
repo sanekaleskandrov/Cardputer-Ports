@@ -4,8 +4,9 @@
 
 **Одна установка для программы и ресурсов.** Магазин получает образ и список
 файлов с GitHub, загружает текстуры, модели и эффекты, проверяет их на карте
-и только потом ставит игру. [DeckDuo 0.2.0 beta 5](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.5)
-устанавливает все восемь игр с **GitHub**, включая [POSTAL Plus](#postal-plus).
+и только потом ставит игру. [DeckDuo 0.2.0 beta 6](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.6)
+получает новые игры, значки, фоны и скриншоты с GitHub без обновления прошивки.
+[Как добавить игру в репозиторий](LIVE.ru.md) · [Каталог](v2/live/catalog.txt) ·
 [Скачать доступные файлы](https://sanekaleskandrov.github.io/ru/games/#downloads)
 
 | Каталог | Карточка игры |

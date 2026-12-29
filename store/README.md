@@ -5,8 +5,9 @@
 **Install a game and its data together.** DeckDuo gets the RAM application
 and manifest from GitHub, fetches the listed textures, models and effects,
 and verifies the files on microSD before activating the game.
-[DeckDuo 0.2.0 beta 5](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.5)
-installs all eight games from **GitHub**, including [POSTAL Plus](#postal-plus).
+[DeckDuo 0.2.0 beta 6](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.6)
+discovers games, icons, backgrounds and screenshots from GitHub without a firmware update.
+[Add a game](LIVE.md) · [Catalogue](v2/live/catalog.txt) ·
 [Download available files](https://sanekaleskandrov.github.io/games/#downloads)
 
 | Catalogue | Signal Grid |

@@ -4,3 +4,7 @@
 *.PAK -text
 *.PCM -text
 *.txt text eol=lf
+*.ART -text
+games/*/game.bin -text
+games/*/data/* -text
+games/*/game.json text eol=lf

@@ -1,0 +1,37 @@
+name: DeckDuo live games
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'store/v2/games/**'
+      - 'store/v2/index.txt'
+      - 'store/v2/adv.txt'
+      - 'store/v2/plus.txt'
+      - 'store/live.py'
+      - 'store/pack.py'
+      - '.github/workflows/live.yml'
+permissions:
+  contents: write
+concurrency: deckduo-live-games
+jobs:
+  publish:
+    if: github.repository == 'sanekaleskandrov/Cardputer-Ports' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - name: Validate RAM images and build the catalogue
+        run: |
+          python3 -m pip install Pillow==12.1.1
+          python3 store/live.py
+      - name: Publish only generated cards and manifests
+        run: |
+          git add -- store/v2/live
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh DeckDuo live catalogue" -- store/v2/live
+          git push origin HEAD:main

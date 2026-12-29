@@ -34,6 +34,10 @@ __pycache__/
 !/store/v2/POSTAL/SOUND.PCM
 *.sav
 *.SAV
+!/store/v2/games/*/game.bin
+!/store/v2/games/*/data/*.BIN
+!/store/v2/games/*/data/*.DAT
+!/store/v2/games/*/data/*.PAK
 *.cfg
 *.conf
 GITHUB.TXT
