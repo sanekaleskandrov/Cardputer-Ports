@@ -28,8 +28,8 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 В режиме GitHub запросов к ПК нет. Приложения и список файлов идут из каталога.
 Магазин сверяет данные на microSD. Если их не хватает и личный источник
 не настроен, он проверяет [общий список источников](v2/sources.txt) на GitHub.
-Для общедоступных комплектов не нужен аккаунт: данные SA-STATE, VC3D и BRM-RAM
-скачиваются из общего зеркала `sanekaleskandrov/Cardputer-Ports-Data`. Знак `-`
+Для общедоступных комплектов не нужен аккаунт: данные SA-STATE, VC3D, BRM-RAM
+и музыка Geometry Dash скачиваются из общего зеркала `sanekaleskandrov/Cardputer-Ports-Data`. Знак `-`
 означает, что публичного комплекта нет; тогда нужны свои данные на карте или
 в [своём репозитории](GITHUB.ru.md). Если источника нет, магазин покажет
 имя нужного файла. Пустое сохранение создаётся на карте только при его
@@ -49,10 +49,12 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 | [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | ПК не нужен |
 | [POSTAL Plus](screens/store-postal-ru.png) | [Данные `/Games/P1`](v2/POSTAL.TXT) · 25 МБ | ПК не нужен |
 | [FR Legends](screens/store-frl.png) | [`/Firmware/FRL217.PAK`](v2/FRL-RAM.TXT) | ПК не нужен |
-| [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` и `RAMDATA.DAT` в `/GDADV`](v2/GD-RAM.TXT) | ПК не нужен |
+| [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` и `RAMDATA.DAT`](v2/GD-RAM.TXT), [треки `00.PCM`…`10.PCM`](v2/GD-EXT.TXT) в `/GDADV` | ПК не нужен |
 
-Магазин не меняет профили, уровни и музыку Geometry Dash. На новой карте
-игра запускается без отдельных треков. Сохранения Wheelie Challenge в `/WHEELIE`
+Магазин не меняет профили и уровни Geometry Dash. Текстуры `ICONS.DAT` и
+`RAMDATA.DAT` ставятся в `/GDADV`; отсутствующие треки `00.PCM`…`10.PCM`
+докачиваются с GitHub, а уже лежащие на карте файлы треков не перезаписываются.
+Игра запускается и без отдельных треков. Сохранения Wheelie Challenge в `/WHEELIE`
 не входят в установочный комплект.
 
 ## POSTAL Plus

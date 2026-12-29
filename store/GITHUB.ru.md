@@ -31,9 +31,9 @@
    коммит. Токен передаётся только на `api.github.com` по HTTPS без
    перенаправлений.
 
-Публичные комплекты для SA-STATE, VC3D и BRM-RAM указаны в `sources.txt`
-и лежат в `sanekaleskandrov/Cardputer-Ports-Data`. Магазин берёт их с GitHub
-без ПК и аккаунта. Signal Grid, игры сообщества и совпавшие файлы на карте
+Публичные комплекты для SA-STATE, VC3D, BRM-RAM и музыки Geometry Dash указаны
+в `sources.txt` и лежат в `sanekaleskandrov/Cardputer-Ports-Data`. Магазин берёт
+их с GitHub без ПК и аккаунта. Signal Grid, игры сообщества и совпавшие файлы на карте
 работают без настройки.
 
 ## Загрузить свои файлы на GitHub

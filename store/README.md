@@ -32,8 +32,8 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 GitHub mode never contacts a PC. The store downloads programs and manifests
 from the catalogue and reuses matching data on microSD. When files are missing
 and no personal source is configured, DeckDuo checks the [shared source list](v2/sources.txt)
-on GitHub without requiring an account. Public packs for SA-STATE, VC3D and
-BRM-RAM are downloaded from `sanekaleskandrov/Cardputer-Ports-Data`. A `-` means
+on GitHub without requiring an account. Public packs for SA-STATE, VC3D, BRM-RAM and
+Geometry Dash music are downloaded from `sanekaleskandrov/Cardputer-Ports-Data`. A `-` means
 no public pack is available; then use your own files on the card or
 [your own repository](GITHUB.md). Without a source, the store names the missing file.
 Blank saves are created on the card only when absent. Installation completes
@@ -52,10 +52,12 @@ see the [steps](GITHUB.md#upload-your-own-files-to-github).
 | [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | No PC needed |
 | [POSTAL Plus](screens/store-postal.png) | [Data in `/Games/P1`](v2/POSTAL.TXT) · 25 MB | No PC needed |
 | [FR Legends](screens/store-frl.png) | [`/Firmware/FRL217.PAK`](v2/FRL-RAM.TXT) | No PC needed |
-| [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` and `RAMDATA.DAT` in `/GDADV`](v2/GD-RAM.TXT) | No PC needed |
+| [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` and `RAMDATA.DAT`](v2/GD-RAM.TXT), [`00.PCM`…`10.PCM` tracks](v2/GD-EXT.TXT) in `/GDADV` | No PC needed |
 
-Geometry Dash profiles, local levels and optional music stay on the card. A clean
-installation has no separate tracks. Wheelie saves in `/WHEELIE` are never installed.
+Geometry Dash profiles and local levels stay on the card. The store installs
+`ICONS.DAT` and `RAMDATA.DAT` in `/GDADV` and downloads missing `00.PCM`…`10.PCM`
+tracks from GitHub without overwriting tracks already on the card. The game also
+starts without separate tracks. Wheelie saves in `/WHEELIE` are never installed.
 
 ## POSTAL Plus
 
@@ -104,7 +106,8 @@ private. Personal saves and music tracks are not served.
 [Official index](v2/index.txt) · [Native paths](v2/adv.txt) · [Community index](v2/forks.txt) · [Legacy index](catalog.txt)
 
 Beta 4 appends the rows from `adv.txt` to `index.txt` before parsing.
-Beta 5 also appends [`plus.txt`](v2/plus.txt) for the POSTAL save format.
+Beta 5 also appends [`plus.txt`](v2/plus.txt) for POSTAL Plus and Geometry Dash
+music. The `GD-EXT` row adds tracks to Geometry Dash instead of a separate shelf entry.
 Keep the final newline in `index.txt`. `native.txt` supports beta 3 (FRL and GD only).
 
 `DECK2` is followed by `STEM|TITLE|REV|BYTES|SHA256|FOLDER|DATA_BYTES|MANIFEST_SHA256|PREVIOUS_SHA256|SOURCE`.

@@ -74,20 +74,44 @@ class Catalog:
             return data
         return fetch_bytes(urllib.parse.urljoin(self.url, urllib.parse.quote(name)), limit)
 
+    def optional_raw(self, name, limit=4 * 1024 * 1024):
+        if self.dir is not None:
+            path = self.dir / name
+            if not path.exists():
+                return None
+            data = path.read_bytes()
+            if len(data) > limit:
+                raise MirrorError(f"catalogue entry too large: {name}")
+            return data
+        try:
+            return fetch_bytes(urllib.parse.urljoin(self.url, urllib.parse.quote(name)), limit)
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                error.close()
+                return None
+            raise
+
     def index(self):
         rows = {}
-        for line in self.raw("index.txt").decode("ascii").splitlines()[1:]:
-            if not line.strip():
+        for name, required in (("index.txt", True), ("adv.txt", False), ("plus.txt", False)):
+            data = self.raw(name) if required else self.optional_raw(name)
+            if data is None:
                 continue
-            fields = line.split("|")
-            if len(fields) != 10:
-                raise MirrorError("bad catalogue row")
-            rows[fields[0]] = dict(
-                stem=fields[0], title=fields[1], revision=fields[2],
-                app_bytes=int(fields[3]), app_sha=fields[4], folder=fields[5],
-                data_bytes=int(fields[6]), pack_sha=fields[7],
-                prior_sha=fields[8], source=fields[9],
-            )
+            lines = data.decode("ascii").splitlines()
+            if required and (not lines or lines[0] != "DECK2"):
+                raise MirrorError(f"bad catalogue header: {name}")
+            for line in lines[1:] if required else lines:
+                if not line.strip():
+                    continue
+                fields = line.split("|")
+                if len(fields) != 10:
+                    raise MirrorError("bad catalogue row")
+                rows[fields[0]] = dict(
+                    stem=fields[0], title=fields[1], revision=fields[2],
+                    app_bytes=int(fields[3]), app_sha=fields[4], folder=fields[5],
+                    data_bytes=int(fields[6]), pack_sha=fields[7],
+                    prior_sha=fields[8], source=fields[9],
+                )
         return rows
 
 

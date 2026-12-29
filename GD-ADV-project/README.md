@@ -3,9 +3,10 @@
 **English** · [Русский](README.ru.md) · [All games](../)
 
 In [DeckDuo](../store/) press **4**, select Geometry Dash and press **Enter** twice.
-The store installs `GD-RAM.BIN` in `/Firmware` and both `.DAT` files in `/GDADV`.
-It preserves profiles, levels and optional music. Press **1**, select the game
-and press **Enter** to launch. The current firmware has no integrated level installer.
+The store installs `GD-RAM.BIN` in `/Firmware`, plus `ICONS.DAT`, `RAMDATA.DAT`
+and missing `00.PCM`…`10.PCM` tracks in `/GDADV`. It preserves profiles, levels
+and tracks already on the card. Press **1**, select the game and press **Enter**
+to launch. The current firmware has no integrated level installer.
 
 ## Archived desktop prototype: level search
 

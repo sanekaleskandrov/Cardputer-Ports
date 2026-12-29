@@ -302,6 +302,18 @@ class MirrorTests(unittest.TestCase):
             mirror.verify_remote("DEMO", "owner/data", "0" * 40, catalog=self.catalog,
                                  progress=lambda line: None)
 
+    def test_catalog_merges_adv_and_plus_rows(self):
+        root = Path(self.tmp.name) / "merged-catalog"
+        root.mkdir()
+        row = "EXT{0}|EXT {0}|1|4096|{1}|EXT{0}|0|-|-|-".format(1, "a" * 64)
+        row2 = "EXT{0}|EXT {0}|1|4096|{1}|EXT{0}|0|-|-|-".format(2, "b" * 64)
+        (root / "index.txt").write_text("DECK2\n", encoding="ascii")
+        (root / "adv.txt").write_text(row + "\n", encoding="ascii")
+        (root / "plus.txt").write_text(row2 + "\n", encoding="ascii")
+        rows = mirror.Catalog(root).index()
+        self.assertEqual(sorted(rows), ["EXT1", "EXT2"])
+        self.assertEqual(rows["EXT2"]["pack_sha"], "-")
+
     def test_config_file(self):
         config = Path(self.tmp.name) / "GITHUB.TXT"
         commit = "a" * 40
