@@ -1,54 +1,17 @@
-# Buckshot Roulette — Cardputer ADV / BinDeck
+# Buckshot Roulette · Original BR-ADV port
 
-**[Новая версия BRM: 3D, скриншоты и установка](../BR3D-ADV/)**. Ниже — предыдущая сборка BR-ADV.
+**English** · [Русский](README.ru.md) · [New 3D edition](../BR3D-ADV/)
 
-## Скриншоты
+This earlier Cardputer ADV version uses pre-rendered graphics, story rounds,
+Double or Nothing and local pass-and-play for 2–4 people. Use your own converted
+`/Games/BR/TABLE.BIN` with `/Firmware/BR-RAM.bin`. Preserve `/Games/BR/BR.SAV`.
+Keep the sibling `SA-ADV/board` directory for building. Run `python build.py --host`
+after converting the resources.
 
-Кадры из тестовой сборки `BR-ADV` на ПК.
+Use **W/S** for mode, **A/D** for targets and **Enter** to confirm. **E** opens
+items, **T** shows help, **Q** pauses or goes back and **R** opens the menu.
 
-| Главное меню | Начало раунда |
-|:---:|:---:|
-| ![Выбор сюжетного режима](screens/menu.png) | ![Расклад патронов в первом раунде](screens/deal.png) |
-| **Игровой стол** | **Инвентарь** |
-| ![Выбор цели за столом](screens/table.png) | ![Предметы в третьем раунде](screens/items.png) |
-
-## Запуск
-
-Локальная адаптация из предоставленной Steam-сборки. В `BinDeck/` лежит готовая структура для FAT32:
-
-* `Firmware/BR-RAM.bin` — приложение для запуска в RAM из BinDeck.
-* `Games/BR/TABLE.BIN` — параметры кампании, графика RGB565 и эффекты.
-* `Games/BR/M0.PCM` … `M6.PCM` — необязательные треки, моно 16 кГц.
-* `Games/BR/BR.SAV` — пустой профиль на два сектора. При обновлении сохраняйте свой файл. При отсутствии файла игра работает с профилем в RAM.
-
-Запуск: завершить USB-обмен, открыть BinDeck и выбрать `BR-RAM.bin`. Этот образ не предназначен для прошивки во flash.
-
-## Управление
-
-* W/S — режим. В Pass and Play кнопки A/D меняют число игроков от 2 до 4.
-* Enter или пробел — подтвердить. На экране подписи введите 1–6 латинских букв, Del стирает. GOD и DEALER зарезервированы.
-* A/D — смена цели, Enter — выстрел. При холостом выстреле в себя ход сохраняется.
-* E — инвентарь. A/D — слот, Enter — применить, Q — назад. Чтобы выбрать соперника для кражи или пропуска хода, сначала выберите его целью. На выбор при краже даётся 7 секунд.
-* T — справка на своём ходу. Q — пауза. R — меню. Ввод имени перехватывает буквенные клавиши.
-* В финале A и D открывают защёлки кейса, Enter — крышку.
-* Options: звук, ускорение, буквенная маркировка патронов, музыка. Records: пять лучших выплат, A/D — локальные достижения.
-
-**Story:** три раунда, параметры 15 загрузок извлечены из `main.scn`. Продолжение с начала раунда, без сохранения порядка патронов. **Double or Nothing:** три случайных раунда на ставку; затем можно забрать деньги или удвоить риск. **Pass and Play:** локальный вариант на одной клавиатуре. Во время просмотра патронов передавайте экран только активному игроку.
-
-Графика предварительно растрирована из 3D-моделей, а логика написана заново на C++. Сцены, интерфейс, поведение дилера, анимации, награды и баланс локальной игры адаптированы. Вступительная прогулка, полные кат-сцены, сетевой режим и интеграция со Steam не реализованы. Интерфейс на английском.
-
-## Сборка на этом ПК
-
-Из `BR-ADV`:
-
-```powershell
-python pack.py
-python assets.py
-python music.py
-python build.py --host
-python build.py
-```
-
-Для конвертации нужны Python, NumPy, SciPy, Pillow и Godot 4.3 в `%TEMP%\opencode\br-43`. Путь к EXE задаётся переменной `BR_EXE`, по умолчанию используется переданная папка Steam. `assets.py` читает импортированные меши через Godot и декодирует S3TC отдельно из PCK, поскольку часть встроенных ссылок JPG указывает на ресурсы, упакованные под именами PNG. `music.py` использует локальную подпапку `Original Soundtrack`. Промежуточные файлы — `%TEMP%\opencode\br-adv-assets`.
-
-Сборка использует драйверы `../SA-ADV/board` и установленные в `%TEMP%\opencode` инструменты `cru-zig`, `cru-pio`, `s3gcc`, `ddtools`. `--host` проверяет игровые правила и рендерит PNG. Обычная сборка проверяет сегменты образа, точку входа, размер и встроенную контрольную сумму. Проверка на ПК не эмулирует периферию ESP32-S3.
+| Main menu · desktop | First round |
+|---|---|
+| ![Mode](screens/menu.png) | ![Deal](screens/deal.png) |
+| ![Table](screens/table.png) | ![Inventory](screens/items.png) |

@@ -1,34 +1,36 @@
 # Cardputer ADV · Порты для BinDeck
 
-[English](README.md) · **Русский** · [Магазин игр](store/)
+[English](README.md) · **Русский** · [Магазин игр](store/README.ru.md)
 
 Коллекция проектов для **M5Stack Cardputer ADV / ESP32-S3**. Игры запускаются
 из оперативной памяти и читают большие файлы с microSD в формате FAT32.
 У каждой игры свой движок, конвертер данных и порядок сборки.
 
+[Игры с ПК через Remote Play](https://github.com/sanekaleskandrov/BinDeck/blob/main/RemotePlay/README.ru.md) · [Как установить игры и текстуры](store/README.ru.md)
+
 ## Галерея игр
 
 Нажми на название или скриншот, чтобы открыть страницу игры.
 
-| [FR Legends · V7](FRL-ADV-V7/FRL-ADV/) | [Wheelie Challenge](Wheelie-ADV/) |
+| [FR Legends · V7](FRL-ADV-V7/FRL-ADV/README.ru.md) | [Wheelie Challenge](Wheelie-ADV/README.ru.md) |
 |:---:|:---:|
-| [![Главное меню FR Legends](FRL-ADV-V7/FRL-ADV/device/home.png)](FRL-ADV-V7/FRL-ADV/) | [![Езда на заднем колесе](Wheelie-ADV/wheelie.png)](Wheelie-ADV/) |
+| [![Главное меню FR Legends](FRL-ADV-V7/FRL-ADV/device/home.png)](FRL-ADV-V7/FRL-ADV/README.ru.md) | [![Езда на заднем колесе](Wheelie-ADV/wheelie.png)](Wheelie-ADV/README.ru.md) |
 | `FRL-RAM.bin` · Cardputer · [Тесты](FRL-ADV-V7/FRL-ADV/TESTS.md) | `WC-RAM.bin` · Cardputer · [Физика](Wheelie-ADV/main/physics.h) |
-| **[Geometry Dash](GD-ADV-project/)** | **[Buckshot Roulette · BRM](BR3D-ADV/)** |
-| [![Полёт между шипами](GD-ADV-project/screens/ship.png)](GD-ADV-project/) | [![Трёхмерный стол с предметами](BR3D-ADV/screens/full.png)](BR3D-ADV/) |
-| `GD-RAM.bin` · ПК · [Подготовка RAM-версии](GD-ADV-project/BinDeck/gd/prepare.py) | `BRM-RAM.bin` · ПК · [Галерея](BR3D-ADV/) |
-| **[GTA San Andreas · SA-STATE](SA-State/)** | **[Vice City · reVC-ADV](https://github.com/sanekaleskandrov/reVC-ADV)** |
-| [![Поездка на BMX к дому CJ](SA-State/screens/bmx.png)](SA-State/) | [![Поездка по Вашингтон-Бич](screens/vice-city.png)](https://github.com/sanekaleskandrov/reVC-ADV) |
-| `SA-STATE.bin` · ПК · [Галерея](SA-State/) | `VC3D.bin` · Cardputer · [Отдельный форк](https://github.com/sanekaleskandrov/reVC-ADV/tree/cardputer-adv/Cardputer) |
+| **[Geometry Dash](GD-ADV-project/README.ru.md)** | **[Buckshot Roulette · BRM](BR3D-ADV/README.ru.md)** |
+| [![Полёт между шипами](GD-ADV-project/screens/ship.png)](GD-ADV-project/README.ru.md) | [![Трёхмерный стол с предметами](BR3D-ADV/screens/full.png)](BR3D-ADV/README.ru.md) |
+| `GD-RAM.bin` · ПК · [Подготовка RAM-версии](GD-ADV-project/BinDeck/gd/prepare.py) | `BRM-RAM.bin` · ПК · [Галерея](BR3D-ADV/README.ru.md) |
+| **[GTA San Andreas · SA-STATE](SA-State/README.ru.md)** | **[GTA Vice City · VC3D](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md)** |
+| [![OG Loc — погоня за Фредди на PCJ-600](SA-State/screens/freddy.png)](SA-State/README.ru.md) | [![Патрульная машина на перекрёстке](screens/vice-city.png)](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) |
+| `SA-STATE.bin` · ПК · [Галерея](SA-State/README.ru.md) | `VC3D.bin` · Cardputer · [Проект и установка](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) |
 
 ## Магазин игр
 
-В [каталоге DeckDuo](store/) доступны Signal Grid, SA-STATE и BRM.
+В [каталоге DeckDuo](store/README.ru.md) доступны Signal Grid, SA-STATE, VC3D и BRM.
 Магазин автоматически обновляет известные официальные сборки и скачивает
-файлы вместе с приложением. Для SA-STATE и BRM данные берутся из твоих
-архивов через DeckData. [Как добавить игру через форк](store/COMMUNITY.md).
+файлы вместе с приложением. Для SA-STATE, VC3D и BRM данные берутся из твоих
+архивов через DeckData. [Как добавить игру через форк](store/COMMUNITY.ru.md).
 Предыдущие версии:
-[Buckshot Roulette](BR-ADV/) и [демо Grove Street](SA-ADV/).
+[Buckshot Roulette](BR-ADV/README.ru.md) и [демо Grove Street](SA-ADV/README.ru.md).
 
 ## Что собирать
 

@@ -7,6 +7,7 @@ __pycache__/
 !/store/v2/GRID.BIN
 !/store/v2/BRM-RAM.BIN
 !/store/v2/SA-STATE.BIN
+!/store/v2/VC3D.BIN
 *.apk
 *.xapk
 *.zip

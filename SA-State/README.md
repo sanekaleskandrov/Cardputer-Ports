@@ -1,26 +1,44 @@
-# GTA San Andreas · SA-STATE
+# GTA San Andreas · SA-STATE for Cardputer ADV
 
-**Cardputer ADV · BinDeck · [RAM app](../store/v2/SA-STATE.BIN)** · [Магазин и DeckData](../store/)
+**English** · [Русский](README.ru.md) · [Game Store](../store/) · [RAM app](../store/v2/SA-STATE.BIN)
 
-Свободный режим и начало сюжетной кампании до Sweet’s Girl. Кадры сняты
-в тестовой сборке SA-STATE на ПК, с разрешением игры 240×135 и увеличением ×3.
+Revision 3 supports free roam and the opening story through **Running Dog**.
+Compete in a lowrider contest in **Cesar Vialpando**, chase Freddy on a
+PCJ-600 in **OG Loc**, then pursue the dealer on foot. English and Russian
+subtitles, pause controls and statistics are available.
 
-| Главное меню | Прилёт в Лос-Сантос |
+## Install
+
+Run DeckData with `SA-STATE-BinDeck.zip`. Select **GTA San Andreas → Install**
+in DeckDuo. The installer puts `SA-STATE.bin` in `/Firmware/` and checks
+[40 files](../store/v2/SA-STATE.TXT) under `/Games/SA2/` (about 1,003 MiB).
+Keep `state.sav`. If a transfer stops, refresh with **R**. **Verify** checks
+the entire set. The [Grove Street demo](../SA-ADV/) uses a different format.
+
+**WASD** moves, **F** enters or exits vehicles, **E** interacts, **Tab** opens
+the map and **Esc** pauses. The game follows the launcher language at startup.
+Use **Options → Language** to change it in the game.
+
+## Desktop screenshots
+
+240 × 135 renders enlarged 3×. Hardware performance for this build is pending.
+
+| Unity Station | Lowrider contest |
 |:---:|:---:|
-| ![Меню на русском](screens/menu.png) | ![Сцена в аэропорту с субтитрами](screens/airport.png) |
-| **Дорога домой на BMX** | **Погоня в Севилье** |
-| ![Маршрут к дому CJ](screens/bmx.png) | ![Уход от погони](screens/pursuit.png) |
-| **Гроув-стрит** | **Закат** |
-| ![Свободный режим](screens/grove.png) | ![Вечернее освещение](screens/sunset.png) |
-| **Hydra** | **Железная дорога** |
-| ![Полёт на Hydra](screens/hydra.png) | ![Поезд у воды](screens/train.png) |
-| **Лас-Вентурас** | **Карта штата** |
-| ![Улица в Лас-Вентурасе](screens/vegas.png) | ![Карта и управление](screens/map.png) |
-
-## Запуск
-
-`/Firmware/SA-STATE.bin` использует данные своей версии в `/Games/SA2/`.
-При обновлении сохрани `state.sav`. У [старого демо](../SA-ADV/) другая
-структура данных. **WASD** — движение, **F** — транспорт, **E** — действие,
-**Tab** — карта, **Esc** — пауза. **Options → Language** меняет язык.
-ПК-тесты прошли; производительность на плате для этой сборки ещё не измерена.
+| ![Cesar](screens/cesar.png) | ![Savanna](screens/bounce.png) |
+| **OG Loc** | **Chasing Freddy** |
+| ![Leaving the station](screens/jail.png) | ![PCJ-600 chase](screens/freddy.png) |
+| **At Smoke's place** | **Running Dog** |
+| ![Kitchen](screens/kitchen.png) | ![Foot chase](screens/running.png) |
+| **Pause** | **Statistics** |
+| ![Pause](screens/pause.png) | ![Stats](screens/stats.png) |
+| **Main menu** | **Los Santos** |
+| ![Menu](screens/menu.png) | ![Airport](screens/airport.png) |
+| **Ride home** | **Seville** |
+| ![BMX](screens/bmx.png) | ![Pursuit](screens/pursuit.png) |
+| **Grove Street** | **Sunset** |
+| ![Free roam](screens/grove.png) | ![Evening light](screens/sunset.png) |
+| **Hydra** | **Railway** |
+| ![Flying](screens/hydra.png) | ![Train](screens/train.png) |
+| **Las Venturas** | **State map** |
+| ![Las Venturas](screens/vegas.png) | ![Map](screens/map.png) |

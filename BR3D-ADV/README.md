@@ -1,24 +1,27 @@
-# Buckshot Roulette · BRM
+# Buckshot Roulette 3D · BRM for Cardputer ADV
 
-**Cardputer ADV · BinDeck · [RAM app](../store/v2/BRM-RAM.BIN)** · [Магазин и DeckData](../store/)
+**English** · [Русский](README.ru.md) · [Game Store](../store/) · [RAM app](../store/v2/BRM-RAM.BIN)
 
-Версия с трёхмерным столом, анимациями, инвентарём и локальной игрой на
-2–4 человека. Кадры нового рендера BRM получены на ПК в разрешении 240×135,
-увеличены втрое. Тесты включали 500 симуляций матчей.
+BRM features an animated 3D table, inventory and local play for 2–4 people.
+Desktop testing included 500 simulated matches.
 
-| Главное меню | Путь в зал |
+Run DeckData with `BRM-Cardputer-ADV.zip`. In DeckDuo select **Buckshot Roulette
+→ Install**. The store installs `/Firmware/BRM-RAM.bin` and checks
+[11 files](../store/v2/BRM-RAM.TXT) in `/Games/B3/`. Keep `BR.SAV`. Files from
+the [older BR port](../BR-ADV/) are incompatible. The game reads the launcher
+language on startup.
+
+**W/S** navigates, **Enter** confirms, **A/D** changes the selection,
+**E** opens the inventory, **T** shows help and **Q** goes back or pauses.
+
+Desktop renders, 240 × 135 enlarged 3×:
+
+| Main menu | Club entrance |
 |:---:|:---:|
-| ![Меню на русском](screens/menu.png) | ![Коридор клуба](screens/lobby.png) |
-| **Стол и предметы** | **Дилер** |
-| ![Стол в 3D](screens/full.png) | ![Взгляд на дилера](screens/dealer.png) |
-| **Выбор цели** | **Инвентарь** |
-| ![Выбор действия](screens/target.png) | ![Ножовка в инвентаре](screens/items.png) |
-| **Локальная игра** | **Статистика** |
-| ![Выбор числа игроков](screens/local.png) | ![Статистика раундов](screens/statistics.png) |
-
-## Запуск
-
-`/Firmware/BRM-RAM.bin` требует совместимых файлов в `/Games/B3/`.
-При обновлении сохрани `BR.SAV`. Данные [прежней версии](../BR-ADV/) из
-`/Games/BR/` не подходят. **W/S** — пункт меню, **Enter** — подтвердить,
-**A/D** — выбор, **E** — инвентарь, **T** — справка, **Q** — назад или пауза.
+| ![Menu](screens/menu.png) | ![Hallway](screens/lobby.png) |
+| **Table** | **Dealer** |
+| ![Table and items](screens/full.png) | ![Dealer](screens/dealer.png) |
+| **Choose a target** | **Inventory** |
+| ![Target](screens/target.png) | ![Items](screens/items.png) |
+| **Local play** | **Statistics** |
+| ![Players](screens/local.png) | ![Round statistics](screens/statistics.png) |

@@ -1,66 +1,19 @@
-# SA-ADV 0.1 · Grove Street
+# SA-ADV 0.1 · Grove Street demo
 
-**[Новая версия SA-STATE: сюжет, транспорт и скриншоты](../SA-State/)**. Ниже — ранняя демоверсия.
+**English** · [Русский](README.ru.md) · [Current SA-STATE port](../SA-State/)
 
-Автономная демоверсия для M5Stack Cardputer ADV (ESP32-S3 без PSRAM), загрузка из BinDeck в RAM. Мир и персонажи подготовлены из предоставленной ПК-сборки San Andreas. Программа работает с SDHC/FAT32 в режиме чтения. ПК и Wi-Fi во время игры не нужны.
+An early offline driving demo for Cardputer ADV. This directory contains
+sources and conversion tools. Prepare `city.bin`, `actors.bin` and `radar.bin`
+from your local data under `/Games/SA/`. Start `/Firmware/SA-ADV.bin` in BinDeck.
+Use `python build.py --host` for desktop checks after preparing the data.
 
-## Скриншоты
+Press **F** beside the green Greenwood. Follow the yellow indicator through
+seven checkpoints and return to Grove Street. **W/S** controls speed, **A/D**
+steers, **Space** applies the handbrake. **J** jumps and **H** sounds the horn.
 
-Кадры демоверсии из тестов на ПК.
-
-| Гроув-стрит | У дома |
-|:---:|:---:|
-| ![Игрок рядом с зелёным Greenwood](grove.png) | ![Вид на дом и машину](home.png) |
-| **Начало заезда** | **Маршрут** |
-| ![За рулём Greenwood на старте](greenwood.png) | ![Разгон по дороге к первой контрольной точке](road.png) |
-
-[Открыть карту East LS](map.png)
-
-## Установка и запуск
-
-Скопируй содержимое `BinDeck` в корень карты, сохраняя структуру:
-
-```
-Firmware/SA-ADV.bin
-Games/SA/city.bin
-Games/SA/actors.bin
-Games/SA/radar.bin
-```
-
-Безопасно извлеки том в Windows, выйди из Mass Storage и запусти **DeckDuo → BinDeck → SA-ADV.bin (RAM)**. Подтверди запуск Enter. Это RAM-образ для BinDeck, а не файл для записи во flash. При ошибке данных на экране будет имя файла или название этапа чтения.
-
-На старте рядом с CJ стоит зелёный Greenwood. Нажми **F**, затем **W**. Для первого заезда двигайся по Гроув-стрит на запад, следи за жёлтым указателем и радаром. В последующих поворотах сбрасывай скорость пробелом. Нужно проехать через семь точек и вернуться на Гроув-стрит. После финиша можно ехать дальше или перезапустить заезд.
-
-| Клавиши | Действие |
+| Grove Street · desktop | Heading home |
 |---|---|
-| W / S | Идти вперёд / назад, газ / тормоз и задний ход |
-| A / D | Поворот |
-| F | Войти в машину на расстоянии до 6 м или выйти |
-| Пробел | Бег / ручник |
-| J / H | Прыжок пешком / гудок в машине |
-| V | Изменить расстояние до камеры |
-| [ / ] | Взгляд влево / вправо |
-| Esc или Tab | Карта и пауза / назад |
-| R | Вернуться в стартовую точку |
-| Esc + R | Перезагрузка устройства |
+| ![Street](grove.png) | ![House](home.png) |
+| ![Starting the race](greenwood.png) | ![Route](road.png) |
 
-## Что перенесено
-
-- Участок Восточного Лос-Сантоса размером 864×768 м в данных, 18×16 секторов по 48 м. Внешнее кольцо служит фоном и границей перемещения. Читаются только девять соседних секторов. Упрощённая геометрия, атлас 8×8 на материал, часть поверхностей имеет плоскую окраску. Высоты и столкновения приближённые, без отдельных уровней эстакад.
-- Модель CJ из пяти частей, 28 трёхмерных поз из `ped.ifp`, три пешехода около стартовой улицы, одна машина Greenwood. Визуализация на CPU, буфер глубины 160×90, экран и интерфейс 240×135. Эффекты двигателя, гудка, удара и контрольной точки синтезируются на устройстве.
-- Свободная прогулка и заезд на время. Нет кампании, исполнения `main.scm`, интерьеров, боя, потока машин, сохранений и радио. Это самостоятельная реализация ограниченной части игры.
-
-## Сборка на этом ПК
-
-Из каталога `SA-ADV`, в PowerShell. Если меняется путь к исходному архиву, задай `$env:SA_ZIP` полным путём к `GTA sa mega downgrade.zip`. Скрипты читают данные, запуск EXE, ASI и CLEO не требуется.
-
-```powershell
-python actors.py
-python city.py
-python build.py --host
-python build.py
-```
-
-Первые две команды нужны только при пересборке данных. Зависимости: Python с numpy, Pillow, scipy, fast-simplification. В `board/` лежит отдельная копия аппаратного слоя, адаптированная из `reVC-ADV-Project` и BinDeck. `build.py` использует установленные в `%TEMP%\opencode` инструменты `s3gcc`, `cru-pio/packages/framework-espidf`, `cru-zig`, `ddtools`. Рабочий каталог сборки — `%TEMP%\opencode\sa-adv-build`. Команды сборки не записывают данные на карту.
-
-`--host` запускает тот же игровой код на ПК, проверяет отрисовку, вход и выход из машины, перемещение, загрузку всех секторов и проезд маршрута по управляющим командам. Время в этом тесте задаётся программно. Кадры теста: [пешком](grove.png), [у дома](home.png), [машина](greenwood.png), [дорога](road.png), [карта](map.png). Счётчик FPS выводится только на устройстве.
+[East Los Santos map](map.png)

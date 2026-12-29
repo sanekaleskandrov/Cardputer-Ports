@@ -6,6 +6,8 @@ Source snapshots for **M5Stack Cardputer ADV / ESP32-S3**. Each project
 keeps its own simulation, converter and build layout. The games run locally
 from RAM and stream larger files from a FAT32 microSD.
 
+[Stream Windows games with Remote Play](https://github.com/sanekaleskandrov/BinDeck/tree/main/RemotePlay) · [Install games and textures](store/)
+
 ## Game gallery
 
 Select a game to see its screenshots, controls and build notes.
@@ -17,14 +19,14 @@ Select a game to see its screenshots, controls and build notes.
 | **[Geometry Dash](GD-ADV-project/)** | **[Buckshot Roulette · BRM](BR3D-ADV/)** |
 | [![Flying between spikes in Geometry Dash](GD-ADV-project/screens/ship.png)](GD-ADV-project/) | [![The 3D table and items in Buckshot Roulette](BR3D-ADV/screens/full.png)](BR3D-ADV/) |
 | `GD-RAM.bin` · PC render · [RAM preparation](GD-ADV-project/BinDeck/gd/prepare.py) | `BRM-RAM.bin` · PC render · [Gallery](BR3D-ADV/) |
-| **[GTA San Andreas · SA-STATE](SA-State/)** | **[Vice City · reVC-ADV](https://github.com/sanekaleskandrov/reVC-ADV)** |
-| [![CJ riding a BMX toward Grove Street](SA-State/screens/bmx.png)](SA-State/) | [![Driving along Washington Beach](screens/vice-city.png)](https://github.com/sanekaleskandrov/reVC-ADV) |
-| `SA-STATE.bin` · PC render · [Gallery](SA-State/) | `VC3D.bin` · Cardputer · [Separate fork](https://github.com/sanekaleskandrov/reVC-ADV/tree/cardputer-adv/Cardputer) |
+| **[GTA San Andreas · SA-STATE](SA-State/)** | **[GTA Vice City · VC3D](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV)** |
+| [![OG Loc: chasing Freddy on the PCJ-600](SA-State/screens/freddy.png)](SA-State/) | [![Police cruiser in traffic](screens/vice-city.png)](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV) |
+| `SA-STATE.bin` · PC render · [Gallery](SA-State/) | `VC3D.bin` · Cardputer · [Project and install](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV) |
 
 ## Game Store
 
-[Signal Grid, SA-STATE and BRM](store/) support automatic official updates
-and data installation. DeckData serves SA-STATE and BRM files from your local
+[Signal Grid, SA-STATE, VC3D and BRM](store/) support automatic official updates
+and data installation. DeckData serves SA-STATE, VC3D and BRM files from your local
 archives. [Publish a game from a fork](store/COMMUNITY.md).
 [Original BR source](BR-ADV/) · [Earlier Grove Street demo](SA-ADV/)
 
@@ -58,5 +60,5 @@ port. Preserve existing save files. A RAM image is not a flash installer.
 · [По-русски](https://github.com/sanekaleskandrov/BinDeck/blob/main/PORTING.ru.md)
 · [Agent skills](https://github.com/sanekaleskandrov/BinDeck/tree/main/.opencode/skills)
 
-The five local snapshots above were supplied without upstream Git history.
+The original local snapshots were supplied without upstream Git history.
 Their names identify the target games; they are independent adaptations.

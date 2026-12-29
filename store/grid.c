@@ -2,10 +2,13 @@
 // reversible moves from the all-lit state, so it always has a solution.
 #include "board.h"
 #include "display.h"
+#include "ru5.h"
 #ifndef HOST
 #include "sd.h"
 #include "fat.h"
+#include "decklang.h"
 #endif
+static bool russian;
 static unsigned cells, seed, stage, moves, focus;
 static uint32_t boards[32];
 #ifndef HOST
@@ -28,7 +31,9 @@ static bool findEntry(uint32_t dir,const char *name,bool folder,uint32_t* result
 }
 static void loadBoards(void){
     uint32_t c;
-    if(startSD()&&mount()&&findEntry(root,"GAMES      ",true,&c)&&
+    if(!startSD()||!mount()){deselect();return;}
+    russian=deckLanguage()==DECK_RU;
+    if(findEntry(root,"GAMES      ",true,&c)&&
        findEntry(c,"GRID       ",true,&c)&&findEntry(c,"BOARDS  DAT",false,&c)&&
        sector(lba(c),chunk)&&!memcmp(chunk,"SG01",4))memcpy(boards,chunk+4,sizeof boards);
     deselect();
@@ -55,7 +60,7 @@ static void startBoard(void){
     if(cells==ALL)toggle(12);
 }
 static void paint(void){
-    headerBar("SIGNAL GRID","PUZZLE");
+    headerBar("SIGNAL GRID",russian?"":"PUZZLE");
     for(unsigned i=0;i<25;i++){
         int x=13+17*(i%5),y=30+17*(i/5);
         if(focus==i)rect(x-1,y-1,17,17,GOLD);
@@ -65,6 +70,16 @@ static void paint(void){
         rect(x+5,y+6,5,5,on?LIME:BAR);
     }
     char tmp[12];
+    if(russian){
+        ruLabel(198,9,"ЛОГИКА",MINT);
+        ruLabel(110,35,"ПОЛЕ",SKY);decimal(tmp,stage);label(161,35,tmp,SNOW);
+        ruLabel(110,49,"ХОДЫ",SKY);decimal(tmp,moves);label(161,49,tmp,SNOW);
+        ruLabel(110,70,cells==ALL?"ГОТОВО!":"ЗАЖГИ ВСЕ 25 КЛЕТОК",GOLD);
+        ruLabel(110,84,cells==ALL?"ENTER  ДАЛЬШЕ":"ENTER  ПЕРЕКЛЮЧИТЬ",MINT);
+        ruLabel(110,98,"R  ЗАНОВО",MUTED);
+        ruLabel(9,123,"WASD  КУРСОР        BACKSPACE  ВЫХОД",SNOW);
+        return;
+    }
     label(110,35,"BOARD",SKY);decimal(tmp,stage);label(161,35,tmp,SNOW);
     label(110,49,"MOVES",SKY);decimal(tmp,moves);label(161,49,tmp,SNOW);
     label(110,70,cells==ALL?"ALL LIT!":"LIGHT ALL 25",GOLD);
