@@ -1,0 +1,26 @@
+[
+  {
+    "id": "CS16",
+    "title": "Counter-Strike 1.6",
+    "sd": "CS1",
+    "shots": [
+      1,
+      2,
+      3
+    ],
+    "cover": true,
+    "sha": "3b1baf68b0e041803f0a6b079056908b81579e4b34116aeee117a9bffa165f75"
+  },
+  {
+    "id": "HALFLIFE",
+    "title": "Half-Life",
+    "sd": "HL1",
+    "shots": [
+      1,
+      2,
+      3
+    ],
+    "cover": true,
+    "sha": "c05181a283a35eda2b717ee8260b9bfeb559249e0b7767eda50f9140e8a6e12a"
+  }
+]

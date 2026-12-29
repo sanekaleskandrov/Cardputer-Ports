@@ -20,6 +20,8 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 
 ## Установка без ПК
 
+Для [Half-Life](v2/games/HALFLIFE/) и [Counter-Strike 1.6](v2/games/CS16/) магазин ставит **только приложение**. До первого запуска [подготовь данные из своей копии Steam](GoldDeck/) на microSD.
+
 1. Подключи Cardputer к Wi-Fi, нажми **4**. В списке **A** выбирает GitHub,
    **D** разрешает DeckData до перезагрузки. На старте выбран GitHub.
 2. Выбери игру через **W/S**, нажми **Enter** для просмотра, затем ещё раз
@@ -49,6 +51,8 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 | [Buckshot Roulette 3D](../BR3D-ADV/README.ru.md) | [11 файлов](v2/BRM-RAM.TXT) · 16 МиБ | `BRM-Cardputer-ADV.zip` |
 | [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | ПК не нужен |
 | [POSTAL Plus](screens/store-postal-ru.png) | [Данные `/Games/P1`](v2/POSTAL.TXT) · 25 МБ | ПК не нужен |
+| [Half-Life](v2/games/HALFLIFE/) | `/Games/HL1` · 61 карта | [Конвертер GoldDeck](GoldDeck/) |
+| [Counter-Strike 1.6](v2/games/CS16/) | `/Games/CS1` · 25 карт | [Конвертер GoldDeck](GoldDeck/) |
 | [FR Legends](screens/store-frl.png) | [`/Firmware/FRL217.PAK`](v2/FRL-RAM.TXT) | ПК не нужен |
 | [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` и `RAMDATA.DAT`](v2/GD-RAM.TXT), [треки `00.PCM`…`10.PCM`](v2/GD-EXT.TXT) в `/GDADV` | ПК не нужен |
 

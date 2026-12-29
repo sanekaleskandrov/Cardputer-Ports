@@ -24,6 +24,8 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 
 ## Install without a PC
 
+For [Half-Life](v2/games/HALFLIFE/) and [Counter-Strike 1.6](v2/games/CS16/), the store installs **only the app**. Before launching, [prepare the microSD data from your Steam installation](GoldDeck/).
+
 1. Connect the handheld to Wi-Fi and press **4**. In the list, **A** selects
    GitHub only. **D** enables DeckData for this session. Boot defaults to GitHub.
 2. Select a game with **W/S**, press **Enter** for its details and again to
@@ -52,6 +54,8 @@ see the [steps](GITHUB.md#upload-your-own-files-to-github).
 | [Buckshot Roulette 3D](../BR3D-ADV/) | [11 files](v2/BRM-RAM.TXT) · 16 MiB | `BRM-Cardputer-ADV.zip` |
 | [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | No PC needed |
 | [POSTAL Plus](screens/store-postal.png) | [Data in `/Games/P1`](v2/POSTAL.TXT) · 25 MB | No PC needed |
+| [Half-Life](v2/games/HALFLIFE/) | `/Games/HL1` · 61 maps | [GoldDeck converter](GoldDeck/) |
+| [Counter-Strike 1.6](v2/games/CS16/) | `/Games/CS1` · 25 maps | [GoldDeck converter](GoldDeck/) |
 | [FR Legends](screens/store-frl.png) | [`/Firmware/FRL217.PAK`](v2/FRL-RAM.TXT) | No PC needed |
 | [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` and `RAMDATA.DAT`](v2/GD-RAM.TXT), [`00.PCM`…`10.PCM` tracks](v2/GD-EXT.TXT) in `/GDADV` | No PC needed |
 

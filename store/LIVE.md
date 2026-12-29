@@ -8,6 +8,7 @@ Optional files:
 
 - `game.json`: `{"title":"Orbit","genre":"Arcade","genre_ru":"Аркада"}`. UTF-8 byte limits are 28, 19 and 39 respectively. The ID is the default title.
 - `icon.png` (square), `cover.png` (16:9) and `1.png`, `2.png`, `3.png` for the gallery. The first shot doubles as the default background. See [GRID](v2/games/GRID/).
+- For separately prepared local assets, use a `game.json` hint such as `"sd":"HL1"` and include setup instructions in `README.md`. The website will show `/Games/HL1`. This hint does not redirect firmware `data/` installs. See [Half-Life](v2/games/HALFLIFE/).
 - `data/LEVEL.DAT` and other read-only assets go to `/Games/ORBIT/`; the app becomes `/Firmware/ORBIT.BIN`. Use up to 64 uppercase FAT 8.3 files, each up to 64 MiB, 128 MiB total, with extensions `BIN DAT MAP TXT GFX LVL PAK`. No subfolders or saves. The game creates its own saves. Special paths and raw sector writes need a compatible port.
 
 **DeckDuo live games** validates the package and generates the [catalogue](v2/live/catalog.txt). Keep the ID when updating. App or asset changes bump the revision automatically. Artwork and title changes do not reinstall the game. Do not edit `live/` manually.

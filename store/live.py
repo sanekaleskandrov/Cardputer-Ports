@@ -75,6 +75,7 @@ def build(root=ROOT):
                 raise ValueError(f'Invalid legacy row: {line}')
             rows[row[0]] = row
     generated = {}
+    web_games = []
     for folder in sorted((root/'games').iterdir()):
         if not folder.is_dir():
             continue
@@ -117,12 +118,20 @@ def build(root=ROOT):
             row[1] = title.upper()
         row.append(digest(art))
         generated[stem+'.ART'] = art
+        if row[10]=='N':
+            sd = meta.get('sd','')
+            if sd and not re.fullmatch('[A-Z0-9_-]{1,8}',sd):
+                raise ValueError(f'{stem}: invalid local data folder')
+            shots = [i for i in range(1,4) if (folder/f'{i}.png').is_file()]
+            web_games.append(dict(id=stem,title=title,sd=sd,shots=shots,
+                                  cover=(folder/'cover.png').is_file(),sha=row[11]))
     for row in rows.values():
         if len(row)==10:
             row.extend(['V','-'])
     if not 1<=len(rows)<=100:
         raise ValueError('Expected 1–100 games')
     generated['catalog.txt'] = ('DECK3\n'+''.join('|'.join(row)+'\n' for row in rows.values())).encode('ascii')
+    generated['games.json'] = (json.dumps(web_games,ensure_ascii=False,indent=2)+'\n').encode('utf8')
     for name,data in generated.items():
         if (output/name).is_symlink():
             raise ValueError(name)
