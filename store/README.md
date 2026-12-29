@@ -36,7 +36,9 @@ on GitHub without requiring an account. A `-` means no public pack is available.
 This currently applies to SA, VC and BRM: use your own files on the card or
 [your own repository](GITHUB.md). Without a source, the store names the missing file.
 Blank saves are created on the card only when absent. Installation completes
-after verification of the full package.
+after verification of the full package. `store/mirror.py` (`prepare`, `upload`,
+`check`, `config`) uploads your own files to a GitHub repository in one commit;
+see the [steps](GITHUB.md#upload-your-own-files-to-github).
 
 ## Game data and optional DeckData mode
 
