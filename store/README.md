@@ -4,9 +4,10 @@
 
 **Install a game and its data together.** DeckDuo gets the RAM application
 and manifest from GitHub, fetches the listed textures, models and effects,
-and verifies the files on microSD before activating the game. Signal Grid
-downloads directly. The other three ports read your converted ZIPs through
-DeckData on your PC.
+and verifies the files on microSD before activating the game. The development
+build defaults to **GitHub**. Signal Grid needs only Wi-Fi and a card.
+The other three ports need your own game data.
+[Download available files](https://sanekaleskandrov.github.io/games/#downloads)
 
 | Catalogue | Signal Grid |
 |---|---|
@@ -20,7 +21,22 @@ These are desktop renders of the DeckDuo development build. You need the
 firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 `BD-EN.bin` library does not include Wi-Fi.
 
-## What gets installed
+## Install without a PC
+
+1. Connect the handheld to Wi-Fi and press **4**. In the list, **A** selects
+   GitHub only. **D** enables DeckData for this session. Boot defaults to GitHub.
+2. Select a game with **W/S**, press **Enter** for its details and again to
+   install. In the details view **A/D** browse screenshots and **Space** enlarges one.
+3. Return to the home screen and press **1** to open the library.
+
+GitHub mode never contacts a PC. The store downloads programs and manifests
+from the catalogue and reuses matching data on microSD. The public catalogue
+does not host the original SA, VC or BRM data. Missing files can come from
+[your own repository](GITHUB.md). Without one, the store names the missing file.
+Blank saves are created on the card only when absent. Installation completes
+after verification of the full package.
+
+## Game data and optional DeckData mode
 
 | Game | Data | Place beside DeckData.py |
 |---|---|---|
@@ -29,14 +45,13 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 | [GTA Vice City](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV) | [41 files](v2/VC3D.TXT) · 414 MiB | `reVC-ADV-BinDeck.zip` and `VC3D-BinDeck-Update.zip` |
 | [Buckshot Roulette 3D](../BR3D-ADV/) | [11 files](v2/BRM-RAM.TXT) · 16 MiB | `BRM-Cardputer-ADV.zip` |
 
-## First installation
+## Transfer from a PC instead of a data repository
 
-1. Press **5** on the DeckDuo home screen to select language, clock and Wi-Fi.
-   Connect the PC to the same home network. For Signal Grid skip to step 3.
+1. Connect the PC and Cardputer to the same home network.
 2. Download this repository on Windows with Python 3.11+. Put your matching
    ZIPs in `store/` without extracting them. Run `python store/DeckData.py`
    from the repository root and check the number of files found.
-3. Press **4** on the Cardputer. Use **W/S** to select a game, **Enter** to
+3. Press **4**, then **D** in the list. Use **W/S** to select a game, **Enter** to
    open details, **A/D** to browse the images and **Space** for full screen.
    Press **Enter** again to install.
 4. On the first local download, type the six digits from the
@@ -48,8 +63,8 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 ## Updates and repair
 
 With saved Wi-Fi, DeckDuo checks recognised official builds at startup, when
-opening the store and on **R**. If an asset is missing or truncated, start
-DeckData and refresh. Interrupted LAN transfers resume from the saved offset.
+opening the store and on **R**. After an interruption select the source and
+refresh. Interrupted LAN transfers resume from the saved offset.
 Use **Verify** for a complete SHA-256 check. Leave space for staging and backups.
 Existing saves, newer images and unrecognised local applications are preserved.
 Updates from community forks require manual selection.
@@ -66,5 +81,5 @@ private. Personal saves and music tracks are not served.
 
 `DECK2` is followed by `STEM|TITLE|REV|BYTES|SHA256|FOLDER|DATA_BYTES|MANIFEST_SHA256|PREVIOUS_SHA256|SOURCE`.
 Each `v2/STEM.TXT` uses `FILE.EXT|BYTES|SHA256|MODE`: `G` for GitHub, `L` for
-local data, `S` for a factory save installed only when missing. Community games
+owner-supplied data, `S` for a factory save created only when missing. Community games
 use `G` only. Apps without data use `-|0|-` for folder, data size and manifest.

@@ -22,6 +22,8 @@ __pycache__/
 *.SAV
 *.cfg
 *.conf
+GITHUB.TXT
+LOCAL.TXT
 *.rgb
 *.wav
 *.mp3
