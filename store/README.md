@@ -24,6 +24,8 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 
 ## Install without a PC
 
+[Does Not Commute](v2/games/COMMUTE/) includes 125 trips across eight districts. The store installs models, maps and sound effects while preserving `TRIPS.SAV` and any local `RADIO.PCM`.
+
 [Minecraft PE 3.0](v2/games/MCPE/) installs with graphics and sound effects on beta 6 or later. Updates preserve the three local worlds in `/Games/MC`.
 
 Starting with [DeckDuo 0.2.0 beta 7](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.7), the store installs [Half-Life](v2/games/HALFLIFE/) and [Counter-Strike 1.6](v2/games/CS16/) over Wi-Fi with their maps and other assets. Existing `state.sav` files are preserved. For beta 6, use the [local data converter](GoldDeck/).
