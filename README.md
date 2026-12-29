@@ -35,7 +35,7 @@ Select a game to see its screenshots, controls and build notes.
 
 ## Game Store
 
-[Signal Grid, SA-STATE, VC3D and BRM](store/) support automatic official updates
+[Signal Grid, SA-STATE, VC3D, BRM, Wheelie Challenge, FR Legends and Geometry Dash](store/) support automatic official updates
 and data installation. SA-STATE, VC3D and BRM data is downloaded from GitHub;
 DeckData can also serve it from local archives. [Publish a game from a fork](store/COMMUNITY.md).
 [Original BR source](BR-ADV/) · [Earlier Grove Street demo](SA-ADV/)

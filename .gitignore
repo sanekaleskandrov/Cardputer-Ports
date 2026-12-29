@@ -8,6 +8,9 @@ __pycache__/
 !/store/v2/BRM-RAM.BIN
 !/store/v2/SA-STATE.BIN
 !/store/v2/VC3D.BIN
+!/store/v2/FRL-RAM.BIN
+!/store/v2/GD-RAM.BIN
+!/store/v2/WC-RAM.BIN
 *.apk
 *.xapk
 *.zip
@@ -16,6 +19,9 @@ __pycache__/
 *.dat
 *.DAT
 !/store/v2/GRID/BOARDS.DAT
+!/store/v2/FRL-RAM/FRL217.PAK
+!/store/v2/GD-RAM/ICONS.DAT
+!/store/v2/GD-RAM/RAMDATA.DAT
 *.pcm
 *.PCM
 *.sav

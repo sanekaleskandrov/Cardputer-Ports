@@ -5,8 +5,9 @@
 **Install a game and its data together.** DeckDuo gets the RAM application
 and manifest from GitHub, fetches the listed textures, models and effects,
 and verifies the files on microSD before activating the game.
-[DeckDuo 0.2.0 beta 1](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1)
-defaults to **GitHub**. All four catalogue entries have online data sources.
+[DeckDuo 0.2.0 beta 3](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.3)
+installs all seven games from **GitHub**. On beta 1/2 press **R** for Wheelie Challenge.
+FR Legends and Geometry Dash require beta 3 for their native SD paths.
 [Download available files](https://sanekaleskandrov.github.io/games/#downloads)
 
 | Catalogue | Signal Grid |
@@ -49,6 +50,12 @@ see the [steps](GITHUB.md#upload-your-own-files-to-github).
 | [GTA San Andreas](../SA-State/) | [40 files](v2/SA-STATE.TXT) · 1,003 MiB | `SA-STATE-BinDeck.zip` |
 | [GTA Vice City](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV) | [41 files](v2/VC3D.TXT) · 414 MiB | `reVC-ADV-BinDeck.zip` and `VC3D-BinDeck-Update.zip` |
 | [Buckshot Roulette 3D](../BR3D-ADV/) | [11 files](v2/BRM-RAM.TXT) · 16 MiB | `BRM-Cardputer-ADV.zip` |
+| [Wheelie Challenge](screens/store-wc.png) | Embedded in `WC-RAM.BIN` | No PC needed |
+| [FR Legends](screens/store-frl.png) | [`/Firmware/FRL217.PAK`](v2/FRL-RAM.TXT) | No PC needed |
+| [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` and `RAMDATA.DAT` in `/GDADV`](v2/GD-RAM.TXT) | No PC needed |
+
+Geometry Dash profiles, local levels and optional music stay on the card. A clean
+installation has no separate tracks. Wheelie saves in `/WHEELIE` are never installed.
 
 ## Transfer from a PC instead of a data repository
 
@@ -62,8 +69,7 @@ see the [steps](GITHUB.md#upload-your-own-files-to-github).
 4. On the first local download, type the six digits from the
    [Cardputer screen](screens/pair.png) **on the PC**. Keep DeckData open.
    For subsequent installs just run the same script.
-5. Press **Backspace**, then **1** to open BinDeck and run the installed game.
-   All four builds read `/DECK.LNG` at launch.
+5. Press **Backspace**, then **1**. Select the game and press **Enter**.
 
 ## Updates and repair
 
@@ -82,7 +88,10 @@ private. Personal saves and music tracks are not served.
 
 ## Catalogue format
 
-[Official index](v2/index.txt) · [Community index](v2/forks.txt) · [Legacy index](catalog.txt)
+[Official index](v2/index.txt) · [Beta 3 additions](v2/native.txt) · [Community index](v2/forks.txt) · [Legacy index](catalog.txt)
+
+Beta 3 appends the rows from `native.txt` to `index.txt` before parsing.
+Keep the final newline in `index.txt`. Earlier versions read only the base index.
 
 `DECK2` is followed by `STEM|TITLE|REV|BYTES|SHA256|FOLDER|DATA_BYTES|MANIFEST_SHA256|PREVIOUS_SHA256|SOURCE`.
 Each `v2/STEM.TXT` uses `FILE.EXT|BYTES|SHA256|MODE`: `G` for GitHub, `L` for

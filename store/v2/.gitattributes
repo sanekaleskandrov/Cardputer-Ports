@@ -1,4 +1,5 @@
 *.TXT -text
 *.BIN -text
 *.DAT -text
+*.PAK -text
 *.txt text eol=lf

@@ -35,7 +35,8 @@
 
 ## Магазин игр
 
-В [каталоге DeckDuo](store/README.ru.md) доступны Signal Grid, SA-STATE, VC3D и BRM.
+В [каталоге DeckDuo beta 3](store/README.ru.md) доступны Signal Grid, SA-STATE, VC3D, BRM,
+Wheelie Challenge, FR Legends и Geometry Dash. Нажми **4**, выбери игру и дважды нажми **Enter**.
 Магазин автоматически обновляет известные официальные сборки и скачивает
 файлы вместе с приложением. Данные SA-STATE, VC3D и BRM магазин скачивает
 с GitHub; через DeckData их можно передать и с ПК. [Как добавить игру через форк](store/COMMUNITY.ru.md).

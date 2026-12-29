@@ -21,7 +21,9 @@ def verify(b):
         if 0x40374000<=a<a+size<=0x403cb700:
             code |= a<=entry<a+size
             a-=0x6f0000
-        elif not 0x3fc88000<=a<a+size<=0x3fcdb700:
+        # BinDeck also accepts RTC RAM segments in ESP-IDF pure RAM images.
+        elif not (0x3fc88000<=a<a+size<=0x3fcdb700 or
+                  0x50000000<=a<a+size<=0x50002000):
             raise ValueError("not a BinDeck RAM app")
         if any(a<end and start<a+size for start,end in segments):
             raise ValueError("overlap")
