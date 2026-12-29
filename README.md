@@ -36,8 +36,8 @@ Select a game to see its screenshots, controls and build notes.
 ## Game Store
 
 [Signal Grid, SA-STATE, VC3D and BRM](store/) support automatic official updates
-and data installation. DeckData serves SA-STATE, VC3D and BRM files from your local
-archives. [Publish a game from a fork](store/COMMUNITY.md).
+and data installation. SA-STATE, VC3D and BRM data is downloaded from GitHub;
+DeckData can also serve it from local archives. [Publish a game from a fork](store/COMMUNITY.md).
 [Original BR source](BR-ADV/) · [Earlier Grove Street demo](SA-ADV/)
 
 ## What to build

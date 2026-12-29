@@ -37,8 +37,8 @@
 
 В [каталоге DeckDuo](store/README.ru.md) доступны Signal Grid, SA-STATE, VC3D и BRM.
 Магазин автоматически обновляет известные официальные сборки и скачивает
-файлы вместе с приложением. Для SA-STATE, VC3D и BRM данные берутся из твоих
-архивов через DeckData. [Как добавить игру через форк](store/COMMUNITY.ru.md).
+файлы вместе с приложением. Данные SA-STATE, VC3D и BRM магазин скачивает
+с GitHub; через DeckData их можно передать и с ПК. [Как добавить игру через форк](store/COMMUNITY.ru.md).
 Предыдущие версии:
 [Buckshot Roulette](BR-ADV/README.ru.md) и [демо Grove Street](SA-ADV/README.ru.md).
 

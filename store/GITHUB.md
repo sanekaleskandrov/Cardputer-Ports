@@ -29,10 +29,10 @@ selects **GitHub** mode; **D** allows DeckData over the LAN until reboot.
    pin the new commit. Tokens are sent only to `api.github.com` over HTTPS
    without following redirects.
 
-There are currently no public packs for SA-STATE, VC3D or BRM-RAM: their
-`sources.txt` entries are `-`. Their data comes from a prepared card or your
-own repository. Signal Grid, community games and matching files already on
-the card need no setup.
+Public packs for SA-STATE, VC3D and BRM-RAM are listed in `sources.txt` and
+hosted in `sanekaleskandrov/Cardputer-Ports-Data`. The store fetches them from
+GitHub without a PC or an account. Signal Grid, community games and matching
+files already on the card need no setup.
 
 ## Upload your own files to GitHub
 

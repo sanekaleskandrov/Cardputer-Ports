@@ -32,8 +32,9 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 GitHub mode never contacts a PC. The store downloads programs and manifests
 from the catalogue and reuses matching data on microSD. When files are missing
 and no personal source is configured, DeckDuo checks the [shared source list](v2/sources.txt)
-on GitHub without requiring an account. A `-` means no public pack is available.
-This currently applies to SA, VC and BRM: use your own files on the card or
+on GitHub without requiring an account. Public packs for SA-STATE, VC3D and
+BRM-RAM are downloaded from `sanekaleskandrov/Cardputer-Ports-Data`. A `-` means
+no public pack is available; then use your own files on the card or
 [your own repository](GITHUB.md). Without a source, the store names the missing file.
 Blank saves are created on the card only when absent. Installation completes
 after verification of the full package. `store/mirror.py` (`prepare`, `upload`,
