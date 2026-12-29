@@ -127,7 +127,9 @@ def build(root=ROOT):
             revision = meta.get('revision',minimum)
             if type(revision) is not int or not minimum<=revision<=99999999:
                 raise ValueError(f'{stem}: revision must be at least {minimum}')
-            prior = (previous[4] if changed else previous[8]) if previous else '-'
+            prior = (previous[4] if changed else previous[8]) if previous else meta.get('previous','-')
+            if prior!='-' and (not isinstance(prior,str) or not re.fullmatch('[a-f0-9]{64}',prior)):
+                raise ValueError(f'{stem}: invalid previous image SHA-256')
             rows[stem] = [stem,stem,str(revision),str(len(app)),digest(app),stem if parts else '-',
                           str(total),pack,prior,'-','N']
         row = rows[stem]

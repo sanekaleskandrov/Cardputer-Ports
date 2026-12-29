@@ -24,6 +24,8 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 
 ## Install without a PC
 
+[Side Effects 2.0](v2/games/SIDEFX/) is a turn-based 3D duel against a bot. The store installs models, rooms, textures and effects and keeps your `/Games/SFX/STATE.SAV` profile.
+
 [Does Not Commute](v2/games/COMMUTE/) includes 125 trips across eight districts. The store installs models, maps and sound effects while preserving `TRIPS.SAV` and any local `RADIO.PCM`.
 
 [Minecraft PE 3.0](v2/games/MCPE/) installs with graphics and sound effects on beta 6 or later. Updates preserve the three local worlds in `/Games/MC`.
