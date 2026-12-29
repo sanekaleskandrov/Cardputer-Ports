@@ -4,13 +4,13 @@
 
 **Одна установка для программы и ресурсов.** Магазин получает образ и список
 файлов с GitHub, загружает текстуры, модели и эффекты, проверяет их на карте
-и только потом ставит игру. [DeckDuo 0.2.0 beta 4](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.4)
-устанавливает все семь игр с **GitHub**, включая обязательный файл `WC169.PAK` для Wheelie Challenge.
+и только потом ставит игру. [DeckDuo 0.2.0 beta 5](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.5)
+устанавливает все восемь игр с **GitHub**, включая [POSTAL Plus](#postal-plus).
 [Скачать доступные файлы](https://sanekaleskandrov.github.io/ru/games/#downloads)
 
 | Каталог | Карточка игры |
 |---|---|
-| ![Семь игр в магазине](screens/store-ru.png) | ![Установка GTA SA](screens/sa-ru.png) |
+| ![Восемь игр в магазине](screens/store-ru.png) | ![Установка GTA SA](screens/sa-ru.png) |
 | **Vice City** | **Загрузка ресурсов** |
 | [![Все файлы VC3D](screens/vice.png)](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) | ![Ход передачи](screens/downloading.png) |
 
@@ -47,12 +47,26 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 | [GTA Vice City](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) | [41 файл](v2/VC3D.TXT) · 414 МиБ | `reVC-ADV-BinDeck.zip` и `VC3D-BinDeck-Update.zip` |
 | [Buckshot Roulette 3D](../BR3D-ADV/README.ru.md) | [11 файлов](v2/BRM-RAM.TXT) · 16 МиБ | `BRM-Cardputer-ADV.zip` |
 | [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | ПК не нужен |
+| [POSTAL Plus](screens/store-postal-ru.png) | [Данные `/Games/P1`](v2/POSTAL.TXT) · 25 МБ | ПК не нужен |
 | [FR Legends](screens/store-frl.png) | [`/Firmware/FRL217.PAK`](v2/FRL-RAM.TXT) | ПК не нужен |
 | [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` и `RAMDATA.DAT` в `/GDADV`](v2/GD-RAM.TXT) | ПК не нужен |
 
 Магазин не меняет профили, уровни и музыку Geometry Dash. На новой карте
 игра запускается без отдельных треков. Сохранения Wheelie Challenge в `/WHEELIE`
 не входят в установочный комплект.
+
+## POSTAL Plus
+
+![Карточка POSTAL Plus](screens/store-postal-ru.png)
+
+В beta 5 нажми **4 → W → Enter → Enter**. Для запуска выбери POSTAL Plus в меню.
+Первый уровень: **New Game → POSTAL → Medium → Start**. **Enter** пропускает дневник,
+**WASD** — движение, **X** — шаг, **Пробел** — огонь, **M** — карта, **P** — пауза.
+[Прохождение Home за 53 секунды](https://sanekaleskandrov.github.io/ru/screenshots/#postal).
+
+Магазин устанавливает `POSTAL.BIN` вместе с картами P1M3, графикой, репликами и эффектами.
+Музыка не включена. Совместимые локальные `SCRIPT.BIN` и `SOUND.PCM` сохраняются.
+Два сектора `GAME.SAV` создаются на карте только при отсутствии файла.
 
 ## Передача с ПК вместо своего репозитория
 
@@ -83,4 +97,4 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 с нужной буквой диска. Храни `/DECKSHOP/LOCAL.TXT` в секрете. Личные сохранения
 и музыкальные треки не передаются.
 
-[Общий каталог](v2/index.txt) · [Дополнение для beta 4](v2/adv.txt) · [Игры из форков](v2/forks.txt) · [Как опубликовать игру](COMMUNITY.ru.md)
+[Общий каталог](v2/index.txt) · [Дополнение для beta 4](v2/adv.txt) · [Дополнение для beta 5](v2/plus.txt) · [Игры из форков](v2/forks.txt) · [Как опубликовать игру](COMMUNITY.ru.md)

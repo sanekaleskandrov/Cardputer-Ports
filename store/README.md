@@ -5,8 +5,8 @@
 **Install a game and its data together.** DeckDuo gets the RAM application
 and manifest from GitHub, fetches the listed textures, models and effects,
 and verifies the files on microSD before activating the game.
-[DeckDuo 0.2.0 beta 4](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.4)
-installs all seven games from **GitHub**, including the `WC169.PAK` pack required by Wheelie Challenge.
+[DeckDuo 0.2.0 beta 5](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.5)
+installs all eight games from **GitHub**, including [POSTAL Plus](#postal-plus).
 [Download available files](https://sanekaleskandrov.github.io/games/#downloads)
 
 | Catalogue | Signal Grid |
@@ -50,11 +50,25 @@ see the [steps](GITHUB.md#upload-your-own-files-to-github).
 | [GTA Vice City](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV) | [41 files](v2/VC3D.TXT) · 414 MiB | `reVC-ADV-BinDeck.zip` and `VC3D-BinDeck-Update.zip` |
 | [Buckshot Roulette 3D](../BR3D-ADV/) | [11 files](v2/BRM-RAM.TXT) · 16 MiB | `BRM-Cardputer-ADV.zip` |
 | [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | No PC needed |
+| [POSTAL Plus](screens/store-postal.png) | [Data in `/Games/P1`](v2/POSTAL.TXT) · 25 MB | No PC needed |
 | [FR Legends](screens/store-frl.png) | [`/Firmware/FRL217.PAK`](v2/FRL-RAM.TXT) | No PC needed |
 | [Geometry Dash](screens/store-gd.png) | [`ICONS.DAT` and `RAMDATA.DAT` in `/GDADV`](v2/GD-RAM.TXT) | No PC needed |
 
 Geometry Dash profiles, local levels and optional music stay on the card. A clean
 installation has no separate tracks. Wheelie saves in `/WHEELIE` are never installed.
+
+## POSTAL Plus
+
+![POSTAL Plus](screens/store-postal.png)
+
+In beta 5 press **4 → W → Enter → Enter**. Start POSTAL Plus from the home screen.
+Choose **New Game → POSTAL → Medium → Start**. **Enter** skips the diary,
+**WASD** moves, **X** walks, **Space** fires, **M** opens the map and **P** pauses.
+[Watch Home in 53 seconds](https://sanekaleskandrov.github.io/screenshots/#postal).
+
+The store pairs `POSTAL.BIN` with P1M3 maps, visuals, voices and effects.
+Music is not bundled. Matching original `SCRIPT.BIN` and `SOUND.PCM` are reused.
+The two `GAME.SAV` sectors are created locally only when the file is absent.
 
 ## Transfer from a PC instead of a data repository
 
@@ -90,6 +104,7 @@ private. Personal saves and music tracks are not served.
 [Official index](v2/index.txt) · [Native paths](v2/adv.txt) · [Community index](v2/forks.txt) · [Legacy index](catalog.txt)
 
 Beta 4 appends the rows from `adv.txt` to `index.txt` before parsing.
+Beta 5 also appends [`plus.txt`](v2/plus.txt) for the POSTAL save format.
 Keep the final newline in `index.txt`. `native.txt` supports beta 3 (FRL and GD only).
 
 `DECK2` is followed by `STEM|TITLE|REV|BYTES|SHA256|FOLDER|DATA_BYTES|MANIFEST_SHA256|PREVIOUS_SHA256|SOURCE`.

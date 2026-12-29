@@ -11,6 +11,12 @@ __pycache__/
 !/store/v2/FRL-RAM.BIN
 !/store/v2/GD-RAM.BIN
 !/store/v2/WC-RAM.BIN
+!/store/v2/POSTAL.BIN
+!/store/v2/POSTAL/ART.BIN
+!/store/v2/POSTAL/CAST.BIN
+!/store/v2/POSTAL/FX.BIN
+!/store/v2/POSTAL/MAPS.BIN
+!/store/v2/POSTAL/SCRIPT.BIN
 *.apk
 *.xapk
 *.zip
@@ -25,6 +31,7 @@ __pycache__/
 !/store/v2/GD-RAM/RAMDATA.DAT
 *.pcm
 *.PCM
+!/store/v2/POSTAL/SOUND.PCM
 *.sav
 *.SAV
 *.cfg

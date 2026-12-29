@@ -2,4 +2,5 @@
 *.BIN -text
 *.DAT -text
 *.PAK -text
+*.PCM -text
 *.txt text eol=lf
