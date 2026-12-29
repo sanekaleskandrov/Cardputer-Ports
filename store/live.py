@@ -6,11 +6,29 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 from pack import digest, manifest, verify
+from mirror import parse_manifest
 
 ROOT = Path(__file__).resolve().parent / 'v2'
 RESERVED = {'DECKDUO','BINDECK','BD-EN','BRUCE','GD-ADV','GD-SD','GD-EXT',
             'GDADV','FIRMWARE','SA2','VC','P1','B3','ART','CON','AUX','PRN','NUL'}
 HEADER = struct.Struct('<4s29s20s40sB2x')
+GOLD = {'CS16': ('CS1', 25), 'HALFLIFE': ('HL1', 61)}
+
+
+def gold_data(stem, parts):
+    folder, maps = GOLD[stem]
+    names = {f'MAP{i}.BIN' for i in range(maps)}
+    names.update(('ACTORS.BIN', 'AUDIO.BIN', 'GUNS.BIN', 'HUD.BIN', 'PROPS.BIN', 'TITLE.BIN'))
+    records = parse_manifest(parts.decode('ascii'))
+    seed = b''.join(bytes(496)+f'GOLD-{folder}-SAVE01'.encode()+bytes([i]) for i in range(2))
+    expected_save = dict(name='STATE.SAV', size=len(seed), sha256=digest(seed), mode='S')
+    if ({p['name'] for p in records if p['mode']=='L' and p['size']<=64*1024**2} != names
+            or len(records)!=len(names)+1 or expected_save not in records):
+        raise ValueError(f'{stem}: invalid GoldDeck manifest')
+    total = sum(p['size'] for p in records)
+    if total>256*1024**2 or len(parts)>8192:
+        raise ValueError(f'{stem}: GoldDeck data exceeds the store limit')
+    return folder,total
 
 
 def field(value, limit):
@@ -60,11 +78,13 @@ def artwork(folder, meta, title):
 def build(root=ROOT):
     output = root/'live'
     output.mkdir(exist_ok=True)
-    old = {}
-    if (output/'catalog.txt').exists():
-        for line in (output/'catalog.txt').read_text('ascii').splitlines()[1:]:
+    old, old_gold = {}, {}
+    for filename, previous_rows in [('catalog.txt',old),('catalog-data.txt',old_gold)]:
+        if not (output/filename).exists():
+            continue
+        for line in (output/filename).read_text('ascii').splitlines()[1:]:
             cols = line.split('|')
-            old[cols[0]] = cols
+            previous_rows[cols[0]] = cols
     rows = {}
     for source in ('index.txt','adv.txt','plus.txt'):
         for line in (root/source).read_text('ascii').splitlines():
@@ -75,6 +95,7 @@ def build(root=ROOT):
                 raise ValueError(f'Invalid legacy row: {line}')
             rows[row[0]] = row
     generated = {}
+    gold_rows = {}
     web_games = []
     for folder in sorted((root/'games').iterdir()):
         if not folder.is_dir():
@@ -125,12 +146,28 @@ def build(root=ROOT):
             shots = [i for i in range(1,4) if (folder/f'{i}.png').is_file()]
             web_games.append(dict(id=stem,title=title,sd=sd,shots=shots,
                                   cover=(folder/'cover.png').is_file(),sha=row[11]))
+            mirror_list = folder/'mirror.txt'
+            if stem in GOLD and mirror_list.is_file():
+                parts = mirror_list.read_bytes()
+                target,total = gold_data(stem,parts)
+                pack = digest(parts)
+                previous = old_gold.get(stem,old.get(stem,row))
+                changed = (previous[4],previous[7])!=(row[4],pack)
+                revision = max(int(row[2]),int(previous[2])+int(changed))
+                prior = previous[4] if previous[4]!=row[4] else previous[8]
+                gold_row = row.copy()
+                gold_row[2] = str(revision)
+                gold_row[5:9] = [target,str(total),pack,prior]
+                gold_rows[stem] = gold_row
+                generated[stem+'.TXT'] = parts
     for row in rows.values():
         if len(row)==10:
             row.extend(['V','-'])
     if not 1<=len(rows)<=100:
         raise ValueError('Expected 1–100 games')
     generated['catalog.txt'] = ('DECK3\n'+''.join('|'.join(row)+'\n' for row in rows.values())).encode('ascii')
+    generated['catalog-data.txt'] = ('DECK3\n'+''.join(
+        '|'.join(gold_rows.get(stem,row))+'\n' for stem,row in rows.items())).encode('ascii')
     generated['games.json'] = (json.dumps(web_games,ensure_ascii=False,indent=2)+'\n').encode('utf8')
     for name,data in generated.items():
         if (output/name).is_symlink():

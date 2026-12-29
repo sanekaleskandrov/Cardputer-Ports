@@ -1,10 +1,10 @@
 # Half-Life · GoldDeck
 
-**Нужны локальные данные.** Магазин устанавливает `HALFLIFE.BIN`. Сначала подготовь [ресурсы для microSD](../../../GoldDeck/) из своей копии Steam и скопируй `/Games/HL1/`. При обновлении сохрани `state.sav`.
+**DeckDuo beta 7:** магазин скачивает `HALFLIFE.BIN` и 61 карту с остальными ресурсами в `/Games/HL1/`. Существующий `state.sav` сохраняется. Для beta 6 доступна [локальная установка ресурсов](../../../GoldDeck/).
 
 61 карта: поездка, лаборатория, боевые участки и эпилог. В поезде **W** ускоряет движение, **Пробел** переносит в лабораторию. **E** — действие, **Tab** — карта.
 
-**Local data required.** The store installs `HALFLIFE.BIN`. Prepare [microSD data](../../../GoldDeck/) from your Steam installation and copy `/Games/HL1/` first. Keep your `state.sav` when updating.
+**DeckDuo beta 7:** the store downloads `HALFLIFE.BIN` and all 61 maps and other assets into `/Games/HL1/`. Existing `state.sav` is preserved. Beta 6 still supports [local asset setup](../../../GoldDeck/).
 
 61 maps: tram ride, laboratory, combat sectors and epilogue. On the tram, **W** speeds up the ride, **Space** skips to the lab. **E** interacts, **Tab** shows the map.
 

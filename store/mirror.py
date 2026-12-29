@@ -160,10 +160,29 @@ def load_game(game, catalog_location):
         raise MirrorError(f"bad game id: {game!r}")
     catalog = Catalog(catalog_location)
     rows = catalog.index()
+    manifest_path = game + ".TXT"
+    if game not in rows:
+        live = catalog.optional_raw("live/catalog-data.txt", limit=64 * 1024)
+        if live:
+            header, *lines = live.decode("ascii").splitlines()
+            if header != "DECK3":
+                raise MirrorError("bad live catalogue header")
+            for line in lines:
+                fields = line.split("|")
+                if len(fields) != 12:
+                    raise MirrorError("bad live catalogue row")
+                if fields[0] == game and fields[10] == "N":
+                    rows[game] = dict(zip(
+                        ("stem","title","revision","app_bytes","app_sha","folder",
+                         "data_bytes","pack_sha","prior_sha","source"), fields))
+                    rows[game]["app_bytes"] = int(fields[3])
+                    rows[game]["data_bytes"] = int(fields[6])
+                    manifest_path = "live/" + manifest_path
+                    break
     if game not in rows:
         raise MirrorError(f"{game} is not in the catalogue")
     row = rows[game]
-    manifest = catalog.raw(game + ".TXT", limit=64 * 1024)
+    manifest = catalog.raw(manifest_path, limit=64 * 1024)
     if hashlib.sha256(manifest).hexdigest() != row["pack_sha"]:
         raise MirrorError("manifest SHA-256 does not match index.txt")
     parts = parse_manifest(manifest.decode("ascii"))
