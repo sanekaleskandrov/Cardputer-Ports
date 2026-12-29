@@ -1,5 +1,9 @@
 __pycache__/
 *.bin
+*.BIN
+!/store/GRID.BIN
+!/store/SA-STATE.BIN
+!/store/BRM-RAM.BIN
 *.apk
 *.xapk
 *.zip

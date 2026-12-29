@@ -1,5 +1,7 @@
 # Cardputer ADV · BinDeck ports
 
+**English** · [Русский](README.ru.md) · [Game Store](store/)
+
 Source snapshots for **M5Stack Cardputer ADV / ESP32-S3**. Each project
 keeps its own simulation, converter and build layout. The games run locally
 from RAM and stream larger files from a FAT32 microSD.
@@ -10,14 +12,20 @@ Select a game to see its screenshots, controls and build notes.
 
 | [FR Legends · V7](FRL-ADV-V7/FRL-ADV/) | [Wheelie Challenge](Wheelie-ADV/) |
 |:---:|:---:|
-| [![Silvia S13 drifting past a cone](FRL-ADV-V7/FRL-ADV/device/vinylrace.png)](FRL-ADV-V7/FRL-ADV/) | [![Rider balancing on the rear wheel](Wheelie-ADV/wheelie.png)](Wheelie-ADV/) |
+| [![FR Legends main menu on Cardputer ADV](FRL-ADV-V7/FRL-ADV/device/home.png)](FRL-ADV-V7/FRL-ADV/) | [![Rider balancing on the rear wheel](Wheelie-ADV/wheelie.png)](Wheelie-ADV/) |
 | `FRL-RAM.bin` · Cardputer · [Tests](FRL-ADV-V7/FRL-ADV/TESTS.md) | `WC-RAM.bin` · Cardputer · [Physics](Wheelie-ADV/main/physics.h) |
-| **[Geometry Dash](GD-ADV-project/)** | **[Buckshot Roulette](BR-ADV/)** |
-| [![Flying between spikes in Geometry Dash](GD-ADV-project/screens/ship.png)](GD-ADV-project/) | [![The dealer across the table in round one](BR-ADV/screens/table.png)](BR-ADV/) |
-| `GD-RAM.bin` · PC render · [RAM preparation](GD-ADV-project/BinDeck/gd/prepare.py) | `BR-RAM.bin` · PC render · [Rules](BR-ADV/rules.h) |
-| **[San Andreas · Grove Street](SA-ADV/)** | **[Vice City · reVC-ADV](https://github.com/sanekaleskandrov/reVC-ADV)** |
-| [![On foot beside the Greenwood on Grove Street](SA-ADV/grove.png)](SA-ADV/) | [![Driving along Washington Beach](screens/vice-city.png)](https://github.com/sanekaleskandrov/reVC-ADV) |
-| `SA-ADV.bin` · PC render · [Board layer](SA-ADV/board/) | `VC3D.bin` · Cardputer · [Separate fork](https://github.com/sanekaleskandrov/reVC-ADV/tree/cardputer-adv/Cardputer) |
+| **[Geometry Dash](GD-ADV-project/)** | **[Buckshot Roulette · BRM](BR3D-ADV/)** |
+| [![Flying between spikes in Geometry Dash](GD-ADV-project/screens/ship.png)](GD-ADV-project/) | [![The 3D table and items in Buckshot Roulette](BR3D-ADV/screens/full.png)](BR3D-ADV/) |
+| `GD-RAM.bin` · PC render · [RAM preparation](GD-ADV-project/BinDeck/gd/prepare.py) | `BRM-RAM.bin` · PC render · [Gallery](BR3D-ADV/) |
+| **[GTA San Andreas · SA-STATE](SA-State/)** | **[Vice City · reVC-ADV](https://github.com/sanekaleskandrov/reVC-ADV)** |
+| [![CJ riding a BMX toward Grove Street](SA-State/screens/bmx.png)](SA-State/) | [![Driving along Washington Beach](screens/vice-city.png)](https://github.com/sanekaleskandrov/reVC-ADV) |
+| `SA-STATE.bin` · PC render · [Gallery](SA-State/) | `VC3D.bin` · Cardputer · [Separate fork](https://github.com/sanekaleskandrov/reVC-ADV/tree/cardputer-adv/Cardputer) |
+
+## Game Store
+
+[Signal Grid, SA-STATE and BRM](store/) are available as RAM apps. Signal Grid
+is self-contained. The two ports require matching data from your own local
+installation. [Original BR source](BR-ADV/) · [Earlier Grove Street demo](SA-ADV/)
 
 ## What to build
 

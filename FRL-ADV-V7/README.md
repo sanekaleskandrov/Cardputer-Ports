@@ -1,8 +1,8 @@
 # FRL-ADV V7 и FRL Local 1.2
 
-| Гараж | Дрифт |
+| Главное меню | Дрифт |
 |:---:|:---:|
-| ![Silvia S13 в гараже](FRL-ADV/device/garage.png) | ![Silvia S13 в повороте](FRL-ADV/device/steer.png) |
+| ![Главное меню FR Legends на Cardputer ADV](FRL-ADV/device/home.png) | ![Silvia S13 в повороте](FRL-ADV/device/steer.png) |
 
 [Скриншоты с Cardputer ADV и управление](FRL-ADV/) · [Сравнение текстур на ПК](FRL-ADV/Textures.png)
 
