@@ -10,13 +10,13 @@ from RAM and stream larger files from a FAT32 microSD.
 
 ## DeckDuo firmware for M5Stack Cardputer ADV
 
-| Home screen | RAM game library |
+| Home screen | W/S to select · Enter to launch |
 |---|---|
-| [![DeckDuo firmware menu](screens/deckduo/deckduo.png)](https://sanekaleskandrov.github.io/) | [![BinDeck library](screens/deckduo/deck-library.png)](https://sanekaleskandrov.github.io/bindeck/) |
+| [![DeckDuo firmware menu](screens/deckduo/deckduo.png)](https://sanekaleskandrov.github.io/) | [![Selecting Vice City](screens/deckduo/home-vc.png)](https://sanekaleskandrov.github.io/screenshots/) |
 | **Game Store** | **Remote Play** |
 | [![Browse the store](store/screens/store.png)](store/) | [![Connect to a Windows game](screens/deckduo/remote.png)](https://sanekaleskandrov.github.io/remote-play/) |
 
-Desktop renders of the development build. [Remote Play tab](screens/deckduo/remote-home.png) · [All 28 firmware screenshots](https://sanekaleskandrov.github.io/screenshots/)
+Desktop renders of [DeckDuo 0.2.0 beta 1](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1). [Remote Play tab](screens/deckduo/remote-home.png) · [Interactive gallery](https://sanekaleskandrov.github.io/screenshots/)
 
 ## Game gallery
 

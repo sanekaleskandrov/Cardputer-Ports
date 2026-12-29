@@ -4,9 +4,9 @@
 
 **Install a game and its data together.** DeckDuo gets the RAM application
 and manifest from GitHub, fetches the listed textures, models and effects,
-and verifies the files on microSD before activating the game. The development
-build defaults to **GitHub**. Signal Grid needs only Wi-Fi and a card.
-The other three ports need your own game data.
+and verifies the files on microSD before activating the game.
+[DeckDuo 0.2.0 beta 1](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1)
+defaults to **GitHub**. All four catalogue entries have online data sources.
 [Download available files](https://sanekaleskandrov.github.io/games/#downloads)
 
 | Catalogue | Signal Grid |
@@ -27,7 +27,7 @@ firmware with the **4 Store** tab and a FAT32 microSD. The standalone
    GitHub only. **D** enables DeckData for this session. Boot defaults to GitHub.
 2. Select a game with **W/S**, press **Enter** for its details and again to
    install. In the details view **A/D** browse screenshots and **Space** enlarges one.
-3. Return to the home screen and press **1** to open the library.
+3. Return to the home screen. Select the game with **W/S** and press **Enter**.
 
 GitHub mode never contacts a PC. The store downloads programs and manifests
 from the catalogue and reuses matching data on microSD. When files are missing

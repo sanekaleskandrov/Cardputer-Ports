@@ -10,13 +10,13 @@
 
 ## Прошивка DeckDuo для M5Stack Cardputer ADV
 
-| Главное меню | Библиотека игр |
+| Главное меню | W/S — выбор игры · Enter — запуск |
 |---|---|
-| [![Меню прошивки DeckDuo](screens/deckduo/home-ru.png)](https://sanekaleskandrov.github.io/ru/) | [![Библиотека BinDeck](screens/deckduo/deck-library.png)](https://sanekaleskandrov.github.io/ru/bindeck/) |
+| [![Меню прошивки DeckDuo](screens/deckduo/home-ru.png)](https://sanekaleskandrov.github.io/ru/) | [![Выбор Vice City](screens/deckduo/ru-home-vc.png)](https://sanekaleskandrov.github.io/ru/screenshots/) |
 | **Магазин игр** | **Remote Play** |
 | [![Каталог магазина](store/screens/store-ru.png)](store/README.ru.md) | [![Подключение к ПК](screens/deckduo/remote-ru.png)](https://sanekaleskandrov.github.io/ru/remote-play/) |
 
-Кадры тестовой сборки на ПК. [Вкладка «ПК»](screens/deckduo/remote-home.png) · [Все 28 скриншотов прошивки](https://sanekaleskandrov.github.io/ru/screenshots/)
+Кадры [DeckDuo 0.2.0 beta 1](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1) на ПК. [Вкладка «ПК»](screens/deckduo/remote-home.png) · [Интерактивная галерея](https://sanekaleskandrov.github.io/ru/screenshots/)
 
 ## Галерея игр
 
