@@ -4,6 +4,9 @@ __pycache__/
 !/store/GRID.BIN
 !/store/SA-STATE.BIN
 !/store/BRM-RAM.BIN
+!/store/v2/GRID.BIN
+!/store/v2/BRM-RAM.BIN
+!/store/v2/SA-STATE.BIN
 *.apk
 *.xapk
 *.zip
@@ -11,6 +14,7 @@ __pycache__/
 *.PAK
 *.dat
 *.DAT
+!/store/v2/GRID/BOARDS.DAT
 *.pcm
 *.PCM
 *.sav

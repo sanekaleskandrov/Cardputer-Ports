@@ -23,9 +23,10 @@ Select a game to see its screenshots, controls and build notes.
 
 ## Game Store
 
-[Signal Grid, SA-STATE and BRM](store/) are available as RAM apps. Signal Grid
-is self-contained. The two ports require matching data from your own local
-installation. [Original BR source](BR-ADV/) · [Earlier Grove Street demo](SA-ADV/)
+[Signal Grid, SA-STATE and BRM](store/) support automatic official updates
+and data installation. DeckData serves SA-STATE and BRM files from your local
+archives. [Publish a game from a fork](store/COMMUNITY.md).
+[Original BR source](BR-ADV/) · [Earlier Grove Street demo](SA-ADV/)
 
 ## What to build
 

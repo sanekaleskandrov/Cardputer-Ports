@@ -1,6 +1,6 @@
 # GTA San Andreas · SA-STATE
 
-**Cardputer ADV · BinDeck · [RAM app](../store/SA-STATE.BIN)** · [Магазин](../store/)
+**Cardputer ADV · BinDeck · [RAM app](../store/v2/SA-STATE.BIN)** · [Магазин и DeckData](../store/)
 
 Свободный режим и начало сюжетной кампании до Sweet’s Girl. Кадры сняты
 в тестовой сборке SA-STATE на ПК, с разрешением игры 240×135 и увеличением ×3.

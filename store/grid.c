@@ -2,7 +2,38 @@
 // reversible moves from the all-lit state, so it always has a solution.
 #include "board.h"
 #include "display.h"
+#ifndef HOST
+#include "sd.h"
+#include "fat.h"
+#endif
 static unsigned cells, seed, stage, moves, focus;
+static uint32_t boards[32];
+#ifndef HOST
+// Read the optional challenge pack without writing to the card.
+static bool findEntry(uint32_t dir,const char *name,bool folder,uint32_t* result){
+    for(unsigned hops=0;clusterOK(dir)&&hops<128;dir=next(dir),++hops){
+        for(unsigned j=0;j<spc;j++){
+            if(!sector(lba(dir)+j,chunk))return false;
+            for(int i=0;i<512;i+=32){
+                uint8_t* d=chunk+i;
+                if(!d[0])return false;
+                if((d[11]&14)||!!(d[11]&16)!=folder||memcmp(d,name,11))continue;
+                if(!folder&&le32(d+28)!=sizeof boards+4)return false;
+                *result=((le16(d+20)&4095)<<16)|le16(d+26);
+                return clusterOK(*result);
+            }
+        }
+    }
+    return false;
+}
+static void loadBoards(void){
+    uint32_t c;
+    if(startSD()&&mount()&&findEntry(root,"GAMES      ",true,&c)&&
+       findEntry(c,"GRID       ",true,&c)&&findEntry(c,"BOARDS  DAT",false,&c)&&
+       sector(lba(c),chunk)&&!memcmp(chunk,"SG01",4))memcpy(boards,chunk+4,sizeof boards);
+    deselect();
+}
+#endif
 enum { ALL=(1u<<25)-1 };
 static void toggle(unsigned i){
     cells^=1u<<i;
@@ -14,7 +45,10 @@ static void toggle(unsigned i){
 static void startBoard(void){
     moves=0;focus=12;cells=ALL;
     seed=stage+731;
-    for(unsigned n=0;n<3+stage%13;n++){
+    uint32_t mask=stage>=1&&stage<=32?boards[stage-1]:0;
+    if(mask){
+        for(unsigned n=0;n<25;n++)if((mask>>n)&1)toggle(n);
+    }else for(unsigned n=0;n<3+stage%13;n++){
         seed=1664525u*seed+1013904223u;
         toggle((seed>>8)%25);
     }
@@ -41,7 +75,7 @@ static void paint(void){
 extern uint8_t bss_start[],bss_end[];
 void deck_boot(void){
     memset(bss_start,0,bss_end-bss_start);
-    stage=1;startBoard();
+    loadBoards();stage=1;startBoard();
     feed();lcdInit();initKeys();draw(false);
     for(;;){
         feed();int k=key();

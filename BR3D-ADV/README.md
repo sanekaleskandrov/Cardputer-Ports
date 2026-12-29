@@ -1,6 +1,6 @@
 # Buckshot Roulette · BRM
 
-**Cardputer ADV · BinDeck · [RAM app](../store/BRM-RAM.BIN)** · [Магазин](../store/)
+**Cardputer ADV · BinDeck · [RAM app](../store/v2/BRM-RAM.BIN)** · [Магазин и DeckData](../store/)
 
 Версия с трёхмерным столом, анимациями, инвентарём и локальной игрой на
 2–4 человека. Кадры нового рендера BRM получены на ПК в разрешении 240×135,
