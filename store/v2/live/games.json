@@ -22,5 +22,17 @@
     ],
     "cover": true,
     "sha": "123eca9598b216c7938414a8639f89782b5af33d537cb72f0b80cc630f261b72"
+  },
+  {
+    "id": "MCPE",
+    "title": "Minecraft PE 3.0",
+    "sd": "",
+    "shots": [
+      1,
+      2,
+      3
+    ],
+    "cover": true,
+    "sha": "5d01103987486010ea12ba71272966be439cceb96ed9517e3c5803b2d1c852bf"
   }
 ]

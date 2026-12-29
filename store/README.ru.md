@@ -20,6 +20,8 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 
 ## Установка без ПК
 
+[Minecraft PE 3.0](v2/games/MCPE/) устанавливается с графикой и звуковыми эффектами на beta 6 и новее. Три мира хранятся отдельно в `/Games/MC` и сохраняются при обновлении.
+
 Начиная с [DeckDuo 0.2.0 beta 7](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.7), магазин по Wi-Fi устанавливает [Half-Life](v2/games/HALFLIFE/) и [Counter-Strike 1.6](v2/games/CS16/) вместе с картами и остальными ресурсами. Существующий `state.sav` сохраняется. На beta 6 доступна [локальная подготовка данных](GoldDeck/).
 
 1. Подключи Cardputer к Wi-Fi, нажми **4**. В списке **A** выбирает GitHub,
