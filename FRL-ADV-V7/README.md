@@ -1,5 +1,11 @@
 # FRL-ADV V7 и FRL Local 1.2
 
+| Гараж | Дрифт |
+|:---:|:---:|
+| ![Silvia S13 в гараже](FRL-ADV/device/garage.png) | ![Silvia S13 в повороте](FRL-ADV/device/steer.png) |
+
+[Скриншоты с Cardputer ADV и управление](FRL-ADV/) · [Сравнение текстур на ПК](FRL-ADV/Textures.png)
+
 * **Cardputer ADV:** скопируй папку `FRL-ADV/Firmware` в корень microSD FAT32. Открой в BinDeck `RAM FRL-RAM.bin`. Готовый комплект также есть в `FRL-ADV-BinDeck.zip`.
 * **Android:** установи `FRL-Local/FRL-Local.apk` или его XAPK. На ПК открой `FRL-Local/FRL-Local.html` в Chrome или Edge.
 * **Исходники:** `FRL-ADV/game.c`, заголовки и скрипты экспорта рядом, `FRL-ADV/phone` для Android и WebAssembly. В `FRL-ADV/wifi` лежит экспериментальный проект ESP-IDF, на плате он не проверялся. Во flash его не устанавливай.

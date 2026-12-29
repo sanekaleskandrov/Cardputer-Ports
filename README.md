@@ -4,14 +4,20 @@ Source snapshots for **M5Stack Cardputer ADV / ESP32-S3**. Each project
 keeps its own simulation, converter and build layout. The games run locally
 from RAM and stream larger files from a FAT32 microSD.
 
-| Port | Start here | RAM file |
-|---|---|---|
-| Buckshot Roulette | [BR-ADV](BR-ADV/) · [rules](BR-ADV/rules.h) | `BR-RAM.bin` |
-| FR Legends | [FRL-ADV V7](FRL-ADV-V7/FRL-ADV/) · [tests](FRL-ADV-V7/FRL-ADV/TESTS.md) | `FRL-RAM.bin` |
-| Geometry Dash | [GD-ADV](GD-ADV-project/) · [RAM preparation](GD-ADV-project/BinDeck/gd/prepare.py) | `GD-RAM.bin` |
-| San Andreas demo | [SA-ADV](SA-ADV/) · [board layer](SA-ADV/board/) | `SA-ADV.bin` |
-| Wheelie Challenge | [Wheelie-ADV](Wheelie-ADV/) · [physics](Wheelie-ADV/main/physics.h) | `WC-RAM.bin` |
-| Vice City | [separate reVC-ADV fork](https://github.com/sanekaleskandrov/reVC-ADV/tree/cardputer-adv/Cardputer) | `VC3D.bin` |
+## Game gallery
+
+Select a game to see its screenshots, controls and build notes.
+
+| [FR Legends · V7](FRL-ADV-V7/FRL-ADV/) | [Wheelie Challenge](Wheelie-ADV/) |
+|:---:|:---:|
+| [![Silvia S13 drifting past a cone](FRL-ADV-V7/FRL-ADV/device/vinylrace.png)](FRL-ADV-V7/FRL-ADV/) | [![Rider balancing on the rear wheel](Wheelie-ADV/wheelie.png)](Wheelie-ADV/) |
+| `FRL-RAM.bin` · Cardputer · [Tests](FRL-ADV-V7/FRL-ADV/TESTS.md) | `WC-RAM.bin` · Cardputer · [Physics](Wheelie-ADV/main/physics.h) |
+| **[Geometry Dash](GD-ADV-project/)** | **[Buckshot Roulette](BR-ADV/)** |
+| [![Flying between spikes in Geometry Dash](GD-ADV-project/screens/ship.png)](GD-ADV-project/) | [![The dealer across the table in round one](BR-ADV/screens/table.png)](BR-ADV/) |
+| `GD-RAM.bin` · PC render · [RAM preparation](GD-ADV-project/BinDeck/gd/prepare.py) | `BR-RAM.bin` · PC render · [Rules](BR-ADV/rules.h) |
+| **[San Andreas · Grove Street](SA-ADV/)** | **[Vice City · reVC-ADV](https://github.com/sanekaleskandrov/reVC-ADV)** |
+| [![On foot beside the Greenwood on Grove Street](SA-ADV/grove.png)](SA-ADV/) | [![Driving along Washington Beach](screens/vice-city.png)](https://github.com/sanekaleskandrov/reVC-ADV) |
+| `SA-ADV.bin` · PC render · [Board layer](SA-ADV/board/) | `VC3D.bin` · Cardputer · [Separate fork](https://github.com/sanekaleskandrov/reVC-ADV/tree/cardputer-adv/Cardputer) |
 
 ## What to build
 
