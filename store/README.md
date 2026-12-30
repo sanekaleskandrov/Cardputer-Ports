@@ -57,7 +57,7 @@ see the [steps](GITHUB.md#upload-your-own-files-to-github).
 | Game | Data | Place beside DeckData.py |
 |---|---|---|
 | [Signal Grid](grid.c) | [32 boards](v2/GRID/BOARDS.DAT) | GitHub only, no PC needed |
-| [GTA San Andreas](../SA-State/) | [40 files](v2/SA-STATE.TXT) · 1,003 MiB | `SA-STATE-BinDeck.zip` |
+| [GTA San Andreas](../SA-State/) | [40 files](v2/SA-STATE.TXT) · 1,013 MiB | `SA-STATE-BinDeck.zip` |
 | [GTA Vice City](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV) | [41 files](v2/VC3D.TXT) · 414 MiB | `reVC-ADV-BinDeck.zip` and `VC3D-BinDeck-Update.zip` |
 | [Buckshot Roulette 3D](../BR3D-ADV/) | [11 files](v2/BRM-RAM.TXT) · 16 MiB | `BRM-Cardputer-ADV.zip` |
 | [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | No PC needed |

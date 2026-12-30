@@ -54,7 +54,7 @@ microSD FAT32. Отдельная программа `BD-EN.bin` работае�
 | Игра | Ресурсы | Что положить рядом с DeckData.py |
 |---|---|---|
 | [Signal Grid](grid.c) | [32 поля](v2/GRID/BOARDS.DAT) | Всё скачивается с GitHub |
-| [GTA San Andreas](../SA-State/README.ru.md) | [40 файлов](v2/SA-STATE.TXT) · 1 003 МиБ | `SA-STATE-BinDeck.zip` |
+| [GTA San Andreas](../SA-State/README.ru.md) | [40 файлов](v2/SA-STATE.TXT) · 1 013 МиБ | `SA-STATE-BinDeck.zip` |
 | [GTA Vice City](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) | [41 файл](v2/VC3D.TXT) · 414 МиБ | `reVC-ADV-BinDeck.zip` и `VC3D-BinDeck-Update.zip` |
 | [Buckshot Roulette 3D](../BR3D-ADV/README.ru.md) | [11 файлов](v2/BRM-RAM.TXT) · 16 МиБ | `BRM-Cardputer-ADV.zip` |
 | [Wheelie Challenge](screens/store-wc.png) | [`/Firmware/WC169.PAK`](v2/WC-RAM.TXT) | ПК не нужен |
