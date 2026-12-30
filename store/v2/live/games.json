@@ -36,6 +36,18 @@
     "sha": "3dd0c3cc66f2239d121668c817a225c1f0f90a64058a6e7fa66276b72a8c22aa"
   },
   {
+    "id": "FNAF3",
+    "title": "FNAF 3",
+    "sd": "",
+    "shots": [
+      1,
+      2,
+      3
+    ],
+    "cover": true,
+    "sha": "7f4678e93809d8bbe301faf15fc78b51426740b4d48c50631d5a8df40adbc5eb"
+  },
+  {
     "id": "GRANNY",
     "title": "Granny",
     "sd": "",
