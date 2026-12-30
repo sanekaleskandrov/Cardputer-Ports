@@ -24,6 +24,18 @@
     "sha": "5cd7eb04136b447c3ed918d6c181519de4106b364aacbaa2d5ff9e7979412fe6"
   },
   {
+    "id": "GRANNY",
+    "title": "Granny",
+    "sd": "",
+    "shots": [
+      1,
+      2,
+      3
+    ],
+    "cover": true,
+    "sha": "54b61fe15a42c984177563d815d68b314bfa54f7f5850af5047ea53c8ebe0e34"
+  },
+  {
     "id": "HALFLIFE",
     "title": "Half-Life",
     "sd": "HL1",
@@ -58,6 +70,18 @@
     ],
     "cover": true,
     "sha": "28c01b62a56a61c9a09bb7089d8894ee71e946516ed2041e18943aaf1c7dd72e"
+  },
+  {
+    "id": "PVZ",
+    "title": "Plants vs. Zombies",
+    "sd": "",
+    "shots": [
+      1,
+      2,
+      3
+    ],
+    "cover": true,
+    "sha": "9aaacab98f67220463f14ac5dbc74f3394892f2d55d629e2cde1b9bc67fc7917"
   },
   {
     "id": "SIDEFX",
