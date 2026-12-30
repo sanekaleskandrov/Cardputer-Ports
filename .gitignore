@@ -38,8 +38,6 @@ __pycache__/
 !/store/v2/games/*/data/*.BIN
 !/store/v2/games/*/data/*.DAT
 !/store/v2/games/*/data/*.PAK
-!/store/v2/apps/catalog.dat
-!/store/v2/apps/deckdu.bin
 *.cfg
 *.conf
 GITHUB.TXT

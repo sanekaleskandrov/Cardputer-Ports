@@ -11,6 +11,3 @@
 games/*/game.bin -text
 games/*/data/* -text
 games/*/game.json text eol=lf
-apps/*.dat binary
-apps/*.dwb binary
-apps/*.bin binary
