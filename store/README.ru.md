@@ -7,7 +7,7 @@
 и только потом ставит игру. Новые игры, значки, фоны и скриншоты
 появляются без обновления прошивки.
 [Как добавить игру в репозиторий](LIVE.ru.md) · [Каталог](v2/live/catalog-data.txt) ·
-[Скачать доступные файлы](https://sanekaleskandrov.github.io/ru/games/#downloads)
+[Исходники портов](../ports/) · [Скачать RAM BIN](https://github.com/sanekaleskandrov/Cardputer-Ports/releases/tag/v0.2.0)
 
 | Каталог · 23 игры | Pizzeria Simulator |
 |---|---|

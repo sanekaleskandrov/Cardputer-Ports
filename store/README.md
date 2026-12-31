@@ -7,7 +7,7 @@ and manifest from GitHub, fetches the listed textures, models and effects,
 and verifies the files on microSD before activating the game. New games,
 icons, backgrounds and screenshots appear without a firmware update.
 [Add a game](LIVE.md) · [Catalogue](v2/live/catalog-data.txt) ·
-[Download available files](https://sanekaleskandrov.github.io/games/#downloads)
+[Port sources](../ports/) · [RAM BIN releases](https://github.com/sanekaleskandrov/Cardputer-Ports/releases/tag/v0.2.0)
 
 | Catalogue · 23 games | Pizzeria Simulator |
 |---|---|

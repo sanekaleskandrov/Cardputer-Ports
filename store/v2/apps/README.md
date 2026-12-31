@@ -1,6 +1,7 @@
 # DeckDuo Apps · Cardputer ADV K132-Adv
 
-Канал beta 18. **2** — приложения, **4 → 2** — приложения в магазине,
+Канал beta 18. [DeckDuo.bin и обновлятор в GitHub Releases](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.18).
+**2** — приложения, **4 → 2** — приложения в магазине,
 **R** — синхронизация по Wi-Fi. Подписанный каталог `catalog.dat` содержит
 версии, размеры и SHA-256 файлов. `browser.dwb` — независимый модуль ввода,
 навигации и разбора HTML, загружаемый с microSD. Есть встроенная резервная версия.

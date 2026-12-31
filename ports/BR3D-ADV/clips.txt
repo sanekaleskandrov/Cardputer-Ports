@@ -1,0 +1,135 @@
+72 fade in
+73 fade out
+74 snap
+77 pan to brief
+80 pickup waiver
+81 put away waiver
+85 adrenaline brightness
+86 brightness fade in
+87 brightness fade out
+88 revival brightness
+93 wobble it
+96 wobble it
+99 flicker
+102 show
+105 hide
+106 show
+109 fade out
+112 fade
+115 camera t est
+119 fade out
+130 revival bind pose
+131 revive player (skeleton)
+152 camera check crt
+153 camera check pills
+154 camera enter backroom
+155 camera exit bathroom
+156 camera idle bathroom
+157 camera player revival
+160 revert
+239 flicker digit
+242 flicker digit
+246 round blinking
+256 hide shells
+257 show shells
+276 clear items
+277 hide items
+278 show items
+281 hide briefcase
+282 show briefcase
+368 load single shell
+384 fire
+401 enemy eject shell_from player
+402 enemy eject shell_from self
+403 enemy put down shotgun
+404 enemy rack shotgun start
+405 enemy return shotgun self
+406 enemy shoot player
+407 enemy shoot self
+408 grab shotgun pointing enemy_loading
+409 grab shotgun_pointing enemy
+411 player eject shell
+412 player eject shell2
+413 player grab shotgun
+414 player place on table after eject
+415 player shoot dealer
+416 player shoot self
+417 spin shotgun
+418 spin shotgun_opponent
+421 muzzle flash fire
+424 cut out
+425 fade in
+426 fade out
+429 hide text
+430 show text
+441 ejecting shell_player1
+444 fade out shell
+450 eject shell
+451 eject shell beer
+454 fade out shell
+467 dealer fly away
+468 dealer return to table
+469 hide dealer
+472 dealer head bob
+475 dealer look forward from left
+476 dealer look forward from right
+477 dealer look left
+478 dealer look right
+487 remove defib device
+490 dealer break cuffs
+491 dealer check handcuffs
+492 dealer death medicine
+493 dealer get handcuffed
+494 dealer grab shotgun
+495 dealer hands on table
+496 dealer hands on table cuffed
+497 dealer holding orange fruit
+498 dealer use adrenaline
+499 dealer use beer
+500 dealer use burner phone
+501 dealer use cigarettes
+502 dealer use expired medicine
+503 dealer use handcuffs
+504 dealer use handsaw
+505 dealer use inverter
+506 dealer use magnifying glass
+507 hide hands
+693 check handcuffs
+694 player break handcuffs
+705 player revert cigarette
+706 player use adrenaline
+707 player use beer
+708 player use burner phone
+709 player use cigarettes
+710 player use expired pills
+711 player use handsaw
+712 player use inverter
+713 player use magnifier
+873 hit
+1185 initial setup
+1186 main setup
+1207 close
+1208 open
+1219 close
+1220 open
+1235 show
+1245 smoker bind pose
+1246 idle smoking (skeleton)
+1294 wobble
+1307 fade in
+1308 fade out
+1381 flicker pill
+1396 default
+1397 loop exterior
+1466 looping
+1469 camera loop car
+1488 raise
+1493 raise
+1496 open
+1535 move to table
+1756 grab form
+1757 put back
+1770 press
+1776 press
+1780 hide
+1781 show

@@ -1,0 +1,1463 @@
+{
+  "0": {
+    "file": "peashootersingle",
+    "frames": 104,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "shooting": 25,
+      "blink": 3,
+      "head_idle": 25,
+      "full_idle": 25,
+      "stem": 50,
+      "all": 104
+    }
+  },
+  "1": {
+    "file": "sunflower",
+    "frames": 29,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "blink": 3,
+      "all": 29
+    }
+  },
+  "2": {
+    "file": "cherrybomb",
+    "frames": 27,
+    "fps": 30.0,
+    "actions": {
+      "idle": 13,
+      "explode": 14,
+      "all": 27
+    }
+  },
+  "3": {
+    "file": "wallnut",
+    "frames": 56,
+    "fps": 12.0,
+    "actions": {
+      "idle": 17,
+      "blink_twice": 6,
+      "all": 56,
+      "idle_damage1": 17,
+      "idle_damage2": 17
+    }
+  },
+  "4": {
+    "file": "potatomine",
+    "frames": 37,
+    "fps": 12.0,
+    "actions": {
+      "armed": 11,
+      "rise": 19,
+      "idle": 1,
+      "blink": 3,
+      "all": 37
+    }
+  },
+  "5": {
+    "file": "snowpea",
+    "frames": 104,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "shooting": 25,
+      "blink": 3,
+      "full_idle": 25,
+      "head_idle": 25,
+      "stem": 50,
+      "all": 104
+    }
+  },
+  "6": {
+    "file": "chomper",
+    "frames": 94,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "bite": 25,
+      "chew": 16,
+      "swallow": 28,
+      "all": 94
+    }
+  },
+  "7": {
+    "file": "peashooter",
+    "frames": 104,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "shooting": 25,
+      "blink": 3,
+      "full_idle": 25,
+      "head_idle": 25,
+      "stem": 50,
+      "all": 104
+    }
+  },
+  "8": {
+    "file": "puffshroom",
+    "frames": 51,
+    "fps": 12.0,
+    "actions": {
+      "idle": 17,
+      "shooting": 13,
+      "sleep": 17,
+      "all": 51
+    }
+  },
+  "9": {
+    "file": "sunshroom",
+    "frames": 63,
+    "fps": 12.0,
+    "actions": {
+      "idle": 12,
+      "sleep": 22,
+      "bigidle": 12,
+      "grow": 12,
+      "bigsleep": 12,
+      "all": 63
+    }
+  },
+  "10": {
+    "file": "fumeshroom",
+    "frames": 68,
+    "fps": 12.0,
+    "actions": {
+      "idle": 17,
+      "shooting": 30,
+      "sleep": 17,
+      "all": 68
+    }
+  },
+  "11": {
+    "file": "gravebuster",
+    "frames": 39,
+    "fps": 12.0,
+    "actions": {
+      "idle": 28,
+      "land": 7,
+      "all": 39
+    }
+  },
+  "12": {
+    "file": "hypnoshroom",
+    "frames": 40,
+    "fps": 12.0,
+    "actions": {
+      "idle": 20,
+      "sleep": 20,
+      "all": 40
+    }
+  },
+  "13": {
+    "file": "scaredyshroom",
+    "frames": 86,
+    "fps": 12.0,
+    "actions": {
+      "idle": 16,
+      "shooting": 15,
+      "sleep": 16,
+      "scaredidle": 11,
+      "scared": 13,
+      "grow": 10,
+      "blink": 3,
+      "all": 86
+    }
+  },
+  "14": {
+    "file": "iceshroom",
+    "frames": 38,
+    "fps": 12.0,
+    "actions": {
+      "idle": 17,
+      "sleep": 17,
+      "all": 38
+    }
+  },
+  "15": {
+    "file": "doomshroom",
+    "frames": 77,
+    "fps": 12.0,
+    "actions": {
+      "idle": 20,
+      "explode": 33,
+      "sleep": 25,
+      "all": 77
+    }
+  },
+  "16": {
+    "file": "lilypad",
+    "frames": 4,
+    "fps": 12.0,
+    "actions": {
+      "idle": 1,
+      "blink": 3,
+      "all": 4
+    }
+  },
+  "17": {
+    "file": "squash",
+    "frames": 73,
+    "fps": 12.0,
+    "actions": {
+      "idle": 19,
+      "blink": 5,
+      "jumpup": 15,
+      "jumpdown": 8,
+      "lookright": 6,
+      "lookleft": 6,
+      "all": 73
+    }
+  },
+  "18": {
+    "file": "threepeater",
+    "frames": 149,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "shooting1": 13,
+      "shooting2": 13,
+      "head_idle2": 25,
+      "blink2": 3,
+      "shooting3": 13,
+      "head_idle3": 25,
+      "blink3": 3,
+      "head_idle1": 25,
+      "blink1": 3,
+      "head1": 25,
+      "head3": 25,
+      "head2": 25,
+      "all": 149
+    }
+  },
+  "19": {
+    "file": "tanglekelp",
+    "frames": 54,
+    "fps": 12.0,
+    "actions": {
+      "idle": 22,
+      "grab": 5,
+      "blink": 3,
+      "idle_aquarium": 22,
+      "all": 54
+    }
+  },
+  "20": {
+    "file": "jalapeno",
+    "frames": 25,
+    "fps": 12.0,
+    "actions": {
+      "idle": 7,
+      "explode": 13,
+      "blink": 5,
+      "all": 25
+    }
+  },
+  "21": {
+    "file": "caltrop",
+    "frames": 35,
+    "fps": 12.0,
+    "actions": {
+      "idle": 21,
+      "attack": 10,
+      "blink": 3,
+      "all": 35
+    }
+  },
+  "22": {
+    "file": "torchwood",
+    "frames": 25,
+    "fps": 12.0,
+    "actions": {
+      "idle": 21,
+      "blink": 4,
+      "all": 25
+    }
+  },
+  "23": {
+    "file": "tallnut",
+    "frames": 37,
+    "fps": 12.0,
+    "actions": {
+      "idle": 17,
+      "blink_twice": 6,
+      "all": 37,
+      "idle_damage1": 17,
+      "idle_damage2": 17
+    }
+  },
+  "24": {
+    "file": "seashroom",
+    "frames": 93,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "shooting": 14,
+      "sleep": 25,
+      "blink": 4,
+      "idle_aquarium": 25,
+      "all": 93
+    }
+  },
+  "25": {
+    "file": "plantern",
+    "frames": 25,
+    "fps": 12.0,
+    "actions": {
+      "idle": 20,
+      "blink": 5,
+      "all": 25
+    }
+  },
+  "26": {
+    "file": "cactus",
+    "frames": 95,
+    "fps": 12.0,
+    "actions": {
+      "idle": 15,
+      "shooting": 18,
+      "rise": 15,
+      "idlehigh": 15,
+      "shootinghigh": 14,
+      "lower": 13,
+      "blink": 5,
+      "all": 95
+    }
+  },
+  "27": {
+    "file": "blover",
+    "frames": 62,
+    "fps": 12.0,
+    "actions": {
+      "idle": 33,
+      "blow": 20,
+      "loop": 10,
+      "all": 62
+    }
+  },
+  "28": {
+    "file": "splitpea",
+    "frames": 132,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "shooting": 25,
+      "blink": 3,
+      "splitpea_shooting": 13,
+      "head_idle": 25,
+      "splitpea_idle": 25,
+      "all": 132
+    }
+  },
+  "29": {
+    "file": "starfruit",
+    "frames": 39,
+    "fps": 12.0,
+    "actions": {
+      "idle": 17,
+      "shoot": 17,
+      "blink": 5,
+      "all": 39
+    }
+  },
+  "30": {
+    "file": "pumpkin",
+    "frames": 21,
+    "fps": 12.0,
+    "actions": {
+      "idle": 21,
+      "all": 21,
+      "idle_damage1": 21,
+      "idle_damage2": 21
+    }
+  },
+  "31": {
+    "file": "magnetshroom",
+    "frames": 131,
+    "fps": 12.0,
+    "actions": {
+      "idle": 29,
+      "shooting": 26,
+      "sleep": 18,
+      "nonactive_idle": 29,
+      "blink": 3,
+      "nonactive_idle2": 5,
+      "all": 131
+    }
+  },
+  "32": {
+    "file": "cabbagepult",
+    "frames": 74,
+    "fps": 12.0,
+    "actions": {
+      "idle": 31,
+      "shooting": 38,
+      "blink": 5,
+      "all": 74
+    }
+  },
+  "33": {
+    "file": "pot",
+    "frames": 39,
+    "fps": 12.0,
+    "actions": {
+      "idle": 13,
+      "zengarden": 13,
+      "waterplants": 13,
+      "all": 39
+    }
+  },
+  "34": {
+    "file": "cornpult",
+    "frames": 77,
+    "fps": 12.0,
+    "actions": {
+      "idle": 19,
+      "shooting": 34,
+      "blink": 5,
+      "full_idle": 19,
+      "all": 77
+    }
+  },
+  "35": {
+    "file": "coffeebean",
+    "frames": 24,
+    "fps": 12.0,
+    "actions": {
+      "idle": 9,
+      "crumble": 14,
+      "all": 24
+    }
+  },
+  "36": {
+    "file": "garlic",
+    "frames": 19,
+    "fps": 12.0,
+    "actions": {
+      "idle": 15,
+      "blink": 3,
+      "all": 19,
+      "idle_damage1": 15,
+      "idle_damage2": 15
+    }
+  },
+  "37": {
+    "file": "umbrellaleaf",
+    "frames": 32,
+    "fps": 12.0,
+    "actions": {
+      "idle": 15,
+      "block": 13,
+      "blink": 4,
+      "all": 32
+    }
+  },
+  "38": {
+    "file": "marigold",
+    "frames": 30,
+    "fps": 33.0,
+    "actions": {
+      "idle": 25,
+      "blink": 5,
+      "all": 30
+    }
+  },
+  "39": {
+    "file": "melonpult",
+    "frames": 74,
+    "fps": 12.0,
+    "actions": {
+      "idle": 31,
+      "shooting": 38,
+      "blink": 5,
+      "all": 74
+    }
+  },
+  "40": {
+    "file": "gatlingpea",
+    "frames": 93,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "shooting": 39,
+      "blink": 3,
+      "head_idle": 25,
+      "all": 93
+    }
+  },
+  "41": {
+    "file": "twinsunflower",
+    "frames": 34,
+    "fps": 12.0,
+    "actions": {
+      "idle": 25,
+      "blink": 5,
+      "blink2": 4,
+      "all": 34
+    }
+  },
+  "42": {
+    "file": "gloomshroom",
+    "frames": 71,
+    "fps": 12.0,
+    "actions": {
+      "idle": 19,
+      "shooting": 28,
+      "sleep": 19,
+      "blink": 5,
+      "all": 71
+    }
+  },
+  "43": {
+    "file": "cattail",
+    "frames": 40,
+    "fps": 12.0,
+    "actions": {
+      "idle": 19,
+      "shooting": 16,
+      "blink": 5,
+      "all": 40
+    }
+  },
+  "44": {
+    "file": "wintermelon",
+    "frames": 74,
+    "fps": 12.0,
+    "actions": {
+      "idle": 31,
+      "shooting": 38,
+      "blink": 5,
+      "all": 74
+    }
+  },
+  "45": {
+    "file": "goldmagnet",
+    "frames": 83,
+    "fps": 12.0,
+    "actions": {
+      "idle": 47,
+      "attract": 31,
+      "blink": 3,
+      "all": 83
+    }
+  },
+  "46": {
+    "file": "spikerock",
+    "frames": 33,
+    "fps": 12.0,
+    "actions": {
+      "idle": 15,
+      "attack": 15,
+      "blink": 3,
+      "all": 33
+    }
+  },
+  "47": {
+    "file": "cobcannon",
+    "frames": 100,
+    "fps": 12.0,
+    "actions": {
+      "idle": 19,
+      "shooting": 42,
+      "blink": 3,
+      "unarmed_idle": 19,
+      "charge": 15,
+      "all": 100
+    }
+  },
+  "48": {
+    "file": "imitater",
+    "frames": 84,
+    "fps": 48.0,
+    "actions": {
+      "idle": 50,
+      "explode": 31,
+      "blink": 3,
+      "all": 84
+    }
+  },
+  "49": {
+    "file": "zombie",
+    "frames": 504,
+    "fps": 12.0,
+    "actions": {
+      "walk": 47,
+      "eat": 40,
+      "death": 39,
+      "waterdeath": 25,
+      "walk2": 47,
+      "death2": 33,
+      "swim": 42,
+      "dance": 50,
+      "superlongdeath": 137,
+      "idle2": 15,
+      "idle": 29,
+      "all": 504
+    }
+  },
+  "50": {
+    "file": "zombie",
+    "frames": 504,
+    "fps": 12.0,
+    "actions": {
+      "walk": 47,
+      "eat": 40,
+      "death": 39,
+      "superlongdeath": 137,
+      "swim": 42,
+      "death2": 33,
+      "walk2": 47,
+      "idle2": 15,
+      "idle": 29,
+      "waterdeath": 25,
+      "dance": 50,
+      "all": 504
+    }
+  },
+  "51": {
+    "file": "zombie",
+    "frames": 504,
+    "fps": 12.0,
+    "actions": {
+      "walk": 47,
+      "eat": 40,
+      "death": 39,
+      "superlongdeath": 137,
+      "swim": 42,
+      "death2": 33,
+      "walk2": 47,
+      "idle2": 15,
+      "idle": 29,
+      "waterdeath": 25,
+      "dance": 50,
+      "all": 504,
+      "walk_damage1": 47,
+      "eat_damage1": 40,
+      "walk_damage2": 47,
+      "eat_damage2": 40
+    }
+  },
+  "52": {
+    "file": "zombie_polevaulter",
+    "frames": 193,
+    "fps": 12.0,
+    "actions": {
+      "run": 37,
+      "eat": 28,
+      "death": 27,
+      "jump": 43,
+      "walk": 45,
+      "idle": 13,
+      "all": 193
+    }
+  },
+  "53": {
+    "file": "zombie",
+    "frames": 504,
+    "fps": 12.0,
+    "actions": {
+      "walk": 47,
+      "eat": 40,
+      "death": 39,
+      "superlongdeath": 137,
+      "swim": 42,
+      "death2": 33,
+      "walk2": 47,
+      "idle2": 15,
+      "idle": 29,
+      "waterdeath": 25,
+      "dance": 50,
+      "all": 504,
+      "walk_damage1": 47,
+      "eat_damage1": 40,
+      "walk_damage2": 47,
+      "eat_damage2": 40
+    }
+  },
+  "54": {
+    "file": "zombie_paper",
+    "frames": 216,
+    "fps": 12.0,
+    "actions": {
+      "walk": 47,
+      "eat": 24,
+      "death": 36,
+      "walk_nopaper": 47,
+      "eat_nopaper": 24,
+      "gasp": 13,
+      "idle": 25,
+      "all": 216
+    }
+  },
+  "55": {
+    "file": "zombie",
+    "frames": 504,
+    "fps": 12.0,
+    "actions": {
+      "walk": 47,
+      "eat": 40,
+      "death": 39,
+      "superlongdeath": 137,
+      "swim": 42,
+      "death2": 33,
+      "walk2": 47,
+      "idle2": 15,
+      "idle": 29,
+      "waterdeath": 25,
+      "dance": 50,
+      "all": 504,
+      "walk_damage1": 47,
+      "eat_damage1": 40,
+      "walk_damage2": 47,
+      "eat_damage2": 40
+    }
+  },
+  "56": {
+    "file": "zombie_football",
+    "frames": 105,
+    "fps": 12.0,
+    "actions": {
+      "walk": 30,
+      "eat": 36,
+      "death": 18,
+      "idle": 21,
+      "all": 105
+    }
+  },
+  "57": {
+    "file": "zombie_disco",
+    "frames": 164,
+    "fps": 24.0,
+    "actions": {
+      "walk": 21,
+      "eat": 31,
+      "death": 44,
+      "moonwalk": 27,
+      "point": 9,
+      "armraise": 22,
+      "all": 164
+    }
+  },
+  "58": {
+    "file": "zombie_backup",
+    "frames": 118,
+    "fps": 24.0,
+    "actions": {
+      "walk": 21,
+      "eat": 31,
+      "death": 44,
+      "armraise": 22,
+      "all": 118
+    }
+  },
+  "59": {
+    "file": "zombie",
+    "frames": 504,
+    "fps": 12.0,
+    "actions": {
+      "swim": 42,
+      "eat": 40,
+      "death": 39,
+      "waterdeath": 25,
+      "superlongdeath": 137,
+      "death2": 33,
+      "walk2": 47,
+      "walk": 47,
+      "idle2": 15,
+      "idle": 29,
+      "dance": 50,
+      "all": 504
+    }
+  },
+  "60": {
+    "file": "zombie_snorkle",
+    "frames": 249,
+    "fps": 12.0,
+    "actions": {
+      "swim": 7,
+      "eat": 25,
+      "death": 35,
+      "uptoeat": 12,
+      "aquarium_swim": 29,
+      "aquarium_bite": 15,
+      "jumpinpool": 19,
+      "aquarium_death": 37,
+      "walk": 37,
+      "idle": 22,
+      "all": 249
+    }
+  },
+  "61": {
+    "file": "zombie_zamboni",
+    "frames": 29,
+    "fps": 30.0,
+    "actions": {
+      "drive": 13,
+      "wheelie1": 16,
+      "all": 29
+    }
+  },
+  "62": {
+    "file": "zombie_bobsled",
+    "frames": 176,
+    "fps": 12.0,
+    "actions": {
+      "walk": 39,
+      "eat": 42,
+      "death": 32,
+      "idle": 15,
+      "push": 24,
+      "jump": 24,
+      "all": 176
+    }
+  },
+  "63": {
+    "file": "zombie_dolphinrider",
+    "frames": 289,
+    "fps": 12.0,
+    "actions": {
+      "ride": 5,
+      "eat": 42,
+      "death": 39,
+      "dolphinjump": 23,
+      "swim": 42,
+      "walkdolphin": 39,
+      "jumpinpool": 45,
+      "idle": 15,
+      "walk": 39,
+      "all": 289
+    }
+  },
+  "64": {
+    "file": "zombie_jackbox",
+    "frames": 103,
+    "fps": 12.0,
+    "actions": {
+      "walk": 19,
+      "eat": 15,
+      "death": 23,
+      "pop": 16,
+      "idle": 17,
+      "all": 103
+    }
+  },
+  "65": {
+    "file": "zombie_balloon",
+    "frames": 155,
+    "fps": 12.0,
+    "actions": {
+      "idle": 13,
+      "eat": 25,
+      "death": 28,
+      "pop": 28,
+      "walk": 41,
+      "swing": 18,
+      "all": 155
+    }
+  },
+  "66": {
+    "file": "zombie_digger",
+    "frames": 200,
+    "fps": 16.0,
+    "actions": {
+      "dig": 18,
+      "eat": 33,
+      "death": 40,
+      "walk": 37,
+      "landing": 14,
+      "drill": 19,
+      "dizzy": 21,
+      "idle": 18,
+      "all": 200
+    }
+  },
+  "67": {
+    "file": "zombie_pogo",
+    "frames": 166,
+    "fps": 12.0,
+    "actions": {
+      "pogo": 11,
+      "eat": 40,
+      "death": 39,
+      "walk": 47,
+      "idle": 29,
+      "all": 166
+    }
+  },
+  "68": {
+    "file": "zombie_yeti",
+    "frames": 105,
+    "fps": 20.0,
+    "actions": {
+      "walk": 34,
+      "eat": 29,
+      "death": 27,
+      "idle": 15,
+      "all": 105
+    }
+  },
+  "69": {
+    "file": "zombie_bungi",
+    "frames": 67,
+    "fps": 12.0,
+    "actions": {
+      "drop": 9,
+      "grab": 15,
+      "raise": 13,
+      "hold": 10,
+      "idle": 20,
+      "all": 67
+    }
+  },
+  "70": {
+    "file": "zombie_ladder",
+    "frames": 215,
+    "fps": 12.0,
+    "actions": {
+      "ladderwalk": 47,
+      "eat": 24,
+      "death": 36,
+      "walk": 47,
+      "laddereat": 24,
+      "placeladder": 12,
+      "idle": 25,
+      "all": 215
+    }
+  },
+  "71": {
+    "file": "zombie_catapult",
+    "frames": 85,
+    "fps": 12.0,
+    "actions": {
+      "walk": 25,
+      "shoot": 32,
+      "idle": 13,
+      "bounce": 15,
+      "all": 85
+    }
+  },
+  "72": {
+    "file": "zombie_gargantuar",
+    "frames": 197,
+    "fps": 12.0,
+    "actions": {
+      "walk": 49,
+      "smash": 33,
+      "death": 59,
+      "throw": 34,
+      "idle": 22,
+      "all": 197
+    }
+  },
+  "73": {
+    "file": "zombie_imp",
+    "frames": 104,
+    "fps": 12.0,
+    "actions": {
+      "walk": 33,
+      "eat": 27,
+      "death": 22,
+      "thrown": 16,
+      "land": 6,
+      "all": 104
+    }
+  },
+  "74": {
+    "file": "zombie_boss",
+    "frames": 792,
+    "fps": 12.0,
+    "actions": {
+      "head_idle": 17,
+      "head_attack_3": 40,
+      "death": 107,
+      "head_enter": 57,
+      "head_leave": 45,
+      "head_attack_1": 40,
+      "head_attack_2": 40,
+      "head_attack_4": 40,
+      "head_attack_5": 43,
+      "enter": 40,
+      "idle": 15,
+      "stomp_1": 31,
+      "stomp_2": 31,
+      "stomp_3": 29,
+      "stomp_4": 29,
+      "rv_1": 38,
+      "spawn_5": 21,
+      "spawn_4": 21,
+      "spawn_3": 21,
+      "spawn_2": 21,
+      "spawn_1": 22,
+      "bungee_1_enter": 25,
+      "bungee_1_leave": 18,
+      "all": 792,
+      "head_idle_damage1": 17,
+      "head_idle_damage2": 17
+    }
+  },
+  "75": {
+    "file": "coin_gold",
+    "frames": 21,
+    "fps": 30.0,
+    "actions": {
+      "all": 21
+    }
+  },
+  "76": {
+    "file": "coin_silver",
+    "frames": 21,
+    "fps": 30.0,
+    "actions": {
+      "all": 21
+    }
+  },
+  "77": {
+    "file": "crazydave",
+    "frames": 266,
+    "fps": 24.0,
+    "actions": {
+      "idle": 21,
+      "smalltalk": 9,
+      "blink": 6,
+      "enter": 18,
+      "leave": 15,
+      "crazy": 36,
+      "blahblah": 31,
+      "grab": 56,
+      "idle_handing": 21,
+      "talk_handing": 9,
+      "mediumtalk": 18,
+      "enter_handing": 18,
+      "enterup": 8,
+      "all": 266
+    }
+  },
+  "78": {
+    "file": "diamond",
+    "frames": 52,
+    "fps": 30.0,
+    "actions": {
+      "all": 52
+    }
+  },
+  "79": {
+    "file": "digger_rising_dirt",
+    "frames": 25,
+    "fps": 12.0,
+    "actions": {
+      "all": 25
+    }
+  },
+  "80": {
+    "file": "finalwave",
+    "frames": 23,
+    "fps": 12.0,
+    "actions": {
+      "all": 23
+    }
+  },
+  "81": {
+    "file": "fire",
+    "frames": 13,
+    "fps": 12.0,
+    "actions": {
+      "all": 13,
+      "flame": 3,
+      "done": 10
+    }
+  },
+  "82": {
+    "file": "firepea",
+    "frames": 25,
+    "fps": 12.0,
+    "actions": {
+      "all": 25
+    }
+  },
+  "83": {
+    "file": "foreground_tombstones",
+    "frames": 20,
+    "fps": 20.0,
+    "actions": {
+      "all": 20,
+      "slide_to_more_ways_to_play": 20
+    }
+  },
+  "84": {
+    "file": "hammer",
+    "frames": 17,
+    "fps": 12.0,
+    "actions": {
+      "whack_zombie": 9,
+      "open_pot": 8,
+      "all": 17
+    }
+  },
+  "85": {
+    "file": "lawnmower",
+    "frames": 34,
+    "fps": 20.0,
+    "actions": {
+      "normal": 17,
+      "tricked": 17,
+      "all": 34
+    }
+  },
+  "86": {
+    "file": "lawnmoweredzombie",
+    "frames": 8,
+    "fps": 12.0,
+    "actions": {
+      "all": 8
+    }
+  },
+  "87": {
+    "file": "loadbar_sprout",
+    "frames": 18,
+    "fps": 12.0,
+    "actions": {
+      "all": 18,
+      "sprout": 18
+    }
+  },
+  "88": {
+    "file": "loadbar_zombiehead",
+    "frames": 18,
+    "fps": 12.0,
+    "actions": {
+      "all": 18,
+      "zombie": 18
+    }
+  },
+  "89": {
+    "file": "moneybag",
+    "frames": 31,
+    "fps": 20.0,
+    "actions": {
+      "all": 31
+    }
+  },
+  "90": {
+    "file": "poolcleaner",
+    "frames": 82,
+    "fps": 12.0,
+    "actions": {
+      "water": 12,
+      "land": 11,
+      "suck": 24,
+      "landsuck": 35,
+      "all": 82
+    }
+  },
+  "91": {
+    "file": "portal_circle",
+    "frames": 61,
+    "fps": 12.0,
+    "actions": {
+      "pulse": 14,
+      "appear": 17,
+      "pulse_reverse": 14,
+      "dissapear": 16,
+      "all": 61
+    }
+  },
+  "92": {
+    "file": "portal_square",
+    "frames": 60,
+    "fps": 12.0,
+    "actions": {
+      "pulse": 18,
+      "appear": 13,
+      "pulse_reverse": 16,
+      "dissapear": 13,
+      "all": 60
+    }
+  },
+  "93": {
+    "file": "puff",
+    "frames": 15,
+    "fps": 12.0,
+    "actions": {
+      "all": 15,
+      "puff": 9
+    }
+  },
+  "94": {
+    "file": "rain_circle",
+    "frames": 19,
+    "fps": 12.0,
+    "actions": {
+      "all": 19
+    }
+  },
+  "95": {
+    "file": "rain_splash",
+    "frames": 8,
+    "fps": 12.0,
+    "actions": {
+      "all": 8
+    }
+  },
+  "96": {
+    "file": "rake",
+    "frames": 8,
+    "fps": 20.0,
+    "actions": {
+      "all": 8
+    }
+  },
+  "97": {
+    "file": "roofcleaner",
+    "frames": 9,
+    "fps": 12.0,
+    "actions": {
+      "all": 9
+    }
+  },
+  "98": {
+    "file": "slotmachine",
+    "frames": 9,
+    "fps": 12.0,
+    "actions": {
+      "all": 9,
+      "return": 5,
+      "pull": 5
+    }
+  },
+  "99": {
+    "file": "sodroll",
+    "frames": 48,
+    "fps": 24.0,
+    "actions": {
+      "all": 48
+    }
+  },
+  "100": {
+    "file": "splash",
+    "frames": 14,
+    "fps": 18.0,
+    "actions": {
+      "all": 14
+    }
+  },
+  "101": {
+    "file": "startreadysetplant",
+    "frames": 22,
+    "fps": 12.0,
+    "actions": {
+      "all": 22
+    }
+  },
+  "102": {
+    "file": "stinky",
+    "frames": 71,
+    "fps": 12.0,
+    "actions": {
+      "crawl": 16,
+      "turn": 8,
+      "in": 19,
+      "out": 15,
+      "idle": 13,
+      "all": 71
+    }
+  },
+  "103": {
+    "file": "sun",
+    "frames": 13,
+    "fps": 12.0,
+    "actions": {
+      "all": 13
+    }
+  },
+  "104": {
+    "file": "textfadeon",
+    "frames": 40,
+    "fps": 12.0,
+    "actions": {
+      "all": 40,
+      "leave": 21,
+      "enter": 20
+    }
+  },
+  "105": {
+    "file": "woodsign",
+    "frames": 57,
+    "fps": 20.0,
+    "actions": {
+      "idle": 40,
+      "drop": 17,
+      "all": 57
+    }
+  },
+  "106": {
+    "file": "z",
+    "frames": 17,
+    "fps": 12.0,
+    "actions": {
+      "all": 17
+    }
+  },
+  "107": {
+    "file": "zengarden_bugspray",
+    "frames": 26,
+    "fps": 30.0,
+    "actions": {
+      "all": 26
+    }
+  },
+  "108": {
+    "file": "zengarden_fertilizer",
+    "frames": 31,
+    "fps": 20.0,
+    "actions": {
+      "all": 31
+    }
+  },
+  "109": {
+    "file": "zengarden_phonograph",
+    "frames": 37,
+    "fps": 30.0,
+    "actions": {
+      "all": 37
+    }
+  },
+  "110": {
+    "file": "zengarden_sprout",
+    "frames": 60,
+    "fps": 12.0,
+    "actions": {
+      "sprout": 10,
+      "idle": 21,
+      "flower": 8,
+      "idle_noflower": 21,
+      "all": 60
+    }
+  },
+  "111": {
+    "file": "zengarden_wateringcan",
+    "frames": 34,
+    "fps": 20.0,
+    "actions": {
+      "water": 17,
+      "all": 34,
+      "water_area": 17
+    }
+  },
+  "112": {
+    "file": "zombie_boss_driver",
+    "frames": 187,
+    "fps": 17.0,
+    "actions": {
+      "drive": 25,
+      "death": 86,
+      "laugh": 13,
+      "damage": 12,
+      "flag_loop": 9,
+      "swell": 9,
+      "idle": 15,
+      "flag": 14,
+      "all": 187
+    }
+  },
+  "113": {
+    "file": "zombie_boss_fireball",
+    "frames": 73,
+    "fps": 12.0,
+    "actions": {
+      "role": 57,
+      "form": 16,
+      "all": 73
+    }
+  },
+  "114": {
+    "file": "zombie_boss_iceball",
+    "frames": 76,
+    "fps": 12.0,
+    "actions": {
+      "role": 59,
+      "form": 16,
+      "all": 76
+    }
+  },
+  "115": {
+    "file": "zombie_charred",
+    "frames": 43,
+    "fps": 15.0,
+    "actions": {
+      "crumble": 43,
+      "blink": 20,
+      "all": 43
+    }
+  },
+  "116": {
+    "file": "zombie_charred_catapult",
+    "frames": 30,
+    "fps": 12.0,
+    "actions": {
+      "all": 30
+    }
+  },
+  "117": {
+    "file": "zombie_charred_digger",
+    "frames": 74,
+    "fps": 15.0,
+    "actions": {
+      "all": 74,
+      "crumble": 37,
+      "crumble_noaxe": 37
+    }
+  },
+  "118": {
+    "file": "zombie_charred_gargantuar",
+    "frames": 43,
+    "fps": 12.0,
+    "actions": {
+      "all": 43
+    }
+  },
+  "119": {
+    "file": "zombie_charred_imp",
+    "frames": 35,
+    "fps": 15.0,
+    "actions": {
+      "all": 35
+    }
+  },
+  "120": {
+    "file": "zombie_charred_zamboni",
+    "frames": 54,
+    "fps": 15.0,
+    "actions": {
+      "all": 54,
+      "blink": 22,
+      "crumble": 32
+    }
+  },
+  "121": {
+    "file": "zombie_flagpole",
+    "frames": 13,
+    "fps": 12.0,
+    "actions": {
+      "all": 13
+    }
+  },
+  "122": {
+    "file": "zombie_surprise",
+    "frames": 15,
+    "fps": 12.0,
+    "actions": {
+      "all": 15
+    }
+  },
+  "123": {
+    "file": "zombieswon",
+    "frames": 25,
+    "fps": 24.0,
+    "actions": {
+      "all": 25
+    }
+  }
+}

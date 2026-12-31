@@ -1,6 +1,6 @@
 # Cardputer ADV · BinDeck ports
 
-**English** · [Русский](README.ru.md) · [Game Store](store/)
+**English** · [Русский](README.ru.md) · [Game Store](store/) · [Port sources](ports/) · [RAM BIN releases](https://github.com/sanekaleskandrov/Cardputer-Ports/releases/tag/v0.2.0)
 
 Source snapshots for **M5Stack Cardputer ADV / ESP32-S3**. Each project
 keeps its own simulation, converter and build layout. The games run locally

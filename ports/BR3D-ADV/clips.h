@@ -1,0 +1,140 @@
+// Generated from main.scn by motion.py
+namespace motion {
+struct Clip {unsigned first, count; float duration;};
+constexpr Clip bath={1,301,10.0f};
+constexpr Clip exitBath={302,131,4.32f};
+constexpr Clip enterClub={433,166,5.5f};
+constexpr Clip pills={599,64,2.1f};
+constexpr Clip crt={663,96,3.14f};
+constexpr Clip revive={759,106,3.47f};
+constexpr Clip car={865,151,5.0f};
+constexpr Clip pan={1016,322,10.7f};
+constexpr Clip spin={1338,91,3.0f};
+constexpr Clip spinOther={1429,91,3.0f};
+constexpr Clip bloodForm={1520,51,1.65f};
+constexpr Clip waiver={1571,85,2.77f};
+constexpr Clip seat={1656,31,1.0f};
+constexpr Clip orange={1687,31,1.0f};
+constexpr Clip resetPack={1718,2,0.01f};
+constexpr Clip putAway={1720,48,1.55f};
+constexpr Clip removePads={1768,25,0.8f};
+constexpr Clip selfDrop={1793,6,0.15f};
+constexpr Clip hideDealer={1799,31,1.0f};
+constexpr Clip idle={1830,61,2.0f};
+constexpr Clip lookLeft={1891,25,0.8f};
+constexpr Clip lookRight={1916,25,0.8f};
+constexpr Clip hit={1941,70,2.3f};
+constexpr Clip trayShow={2011,10,0.3f};
+constexpr Clip trayHide={2021,13,0.4f};
+constexpr Clip load1={2034,63,2.06f};
+constexpr Clip load2={2097,70,2.27f};
+constexpr Clip load3={2167,76,2.48f};
+constexpr Clip load4={2243,82,2.69f};
+constexpr Clip load5={2325,88,2.9f};
+constexpr Clip load6={2413,95,3.11f};
+constexpr Clip load7={2508,101,3.32f};
+constexpr Clip load8={2609,107,3.53f};
+constexpr Clip loads[]={load1,load2,load3,load4,load5,load6,load7,load8};
+constexpr Clip supply={2716,61,2.0f};
+constexpr Clip closeBoxes={2777,52,1.7f};
+constexpr Clip greeting={2829,82,2.7f};
+constexpr Clip cuffed={2911,82,2.7f};
+constexpr Clip medicineDeath={2993,19,0.6f};
+constexpr Clip breakAI={3012,34,1.1f};
+constexpr Clip breakHuman={3046,46,1.5f};
+constexpr Clip defib={3092,160,5.3f};
+constexpr Clip offer={3252,36,1.15f};
+constexpr Clip accept={3288,42,1.35f};
+constexpr Clip decline={3330,42,1.35f};
+constexpr Clip playerOther={3372,64,2.1f};
+constexpr Clip playerOtherReturn={3436,68,2.22f};
+constexpr Clip playerSelf={3504,70,2.3f};
+constexpr Clip playerSelfReturn={3574,80,2.62f};
+constexpr Clip dealerOther={3654,33,1.05f};
+constexpr Clip dealerOtherReturn={3687,68,2.22f};
+constexpr Clip dealerSelf={3755,39,1.25f};
+constexpr Clip dealerSelfReturn={3794,68,2.22f};
+constexpr Clip use1={3862,130,4.28f};
+constexpr Clip use2={3992,141,4.65f};
+constexpr Clip use3={4133,159,5.25f};
+constexpr Clip use4={4292,105,3.45f};
+constexpr Clip use5={4397,94,3.1f};
+constexpr Clip use6={4491,112,3.7f};
+constexpr Clip use7={4603,232,7.7f};
+constexpr Clip use8={4835,160,5.3f};
+constexpr Clip use9={4995,88,2.9f};
+constexpr Clip useItems[]={use1,use2,use3,use4,use5,use6,use7,use8,use9};
+constexpr Clip ai1={5083,109,3.6f};
+constexpr Clip ai2={5192,168,5.56f};
+constexpr Clip ai3={5360,81,2.66f};
+constexpr Clip ai4={5441,142,4.7f};
+constexpr Clip ai5={5583,31,1.0f};
+constexpr Clip ai6={5614,142,4.7f};
+constexpr Clip ai7={5756,139,4.6f};
+constexpr Clip ai8={5895,52,1.7f};
+constexpr Clip ai9={5947,135,4.45f};
+constexpr Clip aiItems[]={ai1,ai2,ai3,ai4,ai5,ai6,ai7,ai8,ai9};
+constexpr Clip arrive={6082,136,4.5f};
+constexpr Clip openCase={6218,178,5.9f};
+struct Curve {float length; unsigned char sample[17];};
+constexpr Curve endFade={3.0f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve endLight={6.0f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve boost={8.0f,{0,255,255,255,255,255,241,217,192,168,144,120,96,72,48,24,0}};
+constexpr Curve startLight={2.0f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve darken={2.0f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve reviveLight={4.0f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve shakeText={1.5f,{0,26,64,110,157,201,236,255,255,239,211,174,134,92,53,22,0}};
+constexpr Curve shakeMoney={1.399999976158142f,{255,232,197,156,112,69,34,9,0,9,34,69,112,156,197,232,255}};
+constexpr Curve prompt={2.0f,{0,32,64,96,128,159,191,223,255,223,191,159,128,96,64,32,0}};
+constexpr Curve interact={3.0999999046325684f,{0,49,99,148,198,247,255,255,255,255,255,247,198,148,99,49,0}};
+constexpr Curve pillText={1.0f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve blood={2.0f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve digitA={0.6000000238418579f,{0,0,0,0,0,0,0,0,255,255,255,255,255,255,255,255,0}};
+constexpr Curve digitB={0.6000000238418579f,{0,0,0,0,0,0,0,0,255,255,255,255,255,255,255,255,0}};
+constexpr Curve roundBlink={0.6000000238418579f,{0,32,64,96,128,159,191,223,255,223,191,159,128,96,64,32,0}};
+constexpr Curve flash={0.03999999910593033f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve contrast={0.30000001192092896f,{255,246,234,219,203,186,167,147,128,108,88,69,52,36,21,9,0}};
+constexpr Curve cutLight={0.10000000149011612f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve roomOn={0.8999999761581421f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve roomOff={0.8999999761581421f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve targetOut={0.20000000298023224f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve targetIn={1.0f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve fadePlayer={1.0f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve fadeEnemy={1.0f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve impact={0.4000000059604645f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve grid={0.4000000059604645f,{0,64,128,191,255,191,128,64,0,64,127,191,255,191,128,64,0}};
+constexpr Curve terminal={1.0f,{0,16,32,48,64,80,96,112,128,143,159,175,191,207,223,239,255}};
+constexpr Curve bottle={0.8999999761581421f,{15,0,20,53,99,149,194,226,255,226,194,149,99,53,20,0,15}};
+constexpr Curve street={4.166669845581055f,{0,15,31,47,63,79,95,111,127,143,159,175,191,207,223,239,255}};
+constexpr Curve clearItems={1.600000023841858f,{255,185,88,18,0,9,18,18,18,18,18,9,0,18,88,185,255}};
+constexpr Curve lower={0.6000000238418579f,{255,235,207,173,136,100,66,37,17,6,1,0,3,7,12,16,17}};
+constexpr Curve lift={0.8999999761581421f,{18,18,18,18,18,18,16,10,3,0,6,26,66,118,173,222,255}};
+constexpr Curve pillOut={0.30000001192092896f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve exitFade={2.5f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve unlocked={1.0f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve revert={2.0f,{0,16,32,48,64,80,96,112,127,143,159,175,191,207,223,239,255}};
+constexpr Curve crtOut={1.0f,{255,239,223,207,191,175,159,143,128,112,96,80,64,48,32,16,0}};
+constexpr Curve flesh={3.0f,{0,26,64,110,157,201,236,255,255,239,211,174,134,92,53,22,0}};
+constexpr float snap=1.0f;
+constexpr float handsHidden=1.0f;
+constexpr float streetStart=0.0f;
+constexpr float fallPeriod=3.3166699409484863f,fallDistance=-5.032209873199463f,recordPeriod=5.0f;
+constexpr float menuMatrix0[12]={2.3024699687957764f,-0.618707001209259f,12.178099632263184f,0.021186700090765953f,4.6525100438898903e-10f,-0.9997760057449341f,0.15639899671077728f,0.9876880049705505f,0.003314319998025894f,0.9874669909477234f,-0.15643399953842163f,0.020925799384713173f};
+constexpr float menuMatrix1[12]={0.553272008895874f,0.0f,12.234700202941895f,1.0f,0.0f,0.0f,0.0f,1.0f,0.0f,0.0f,0.0f,1.0f};
+constexpr float menuMatrix2[12]={-0.5533760190010071f,-0.08021070063114166f,12.234700202941895f,1.0f,0.0f,0.0f,0.0f,1.0f,0.0f,0.0f,0.0f,1.0f};
+constexpr float menuFocal=132.47620912159766f;
+constexpr float birds[9][12]={
+{-1.42702289198715f,0.01767600797818858f,-3.1436761593078373f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+{-1.42702289198715f,0.01767600797818858f,1.018143894746423f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+{0.11674499983709552f,0.01767600797818858f,-0.6915111517165897f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+{3.658047122012789f,0.01767600797818858f,-0.6915111517165897f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+{4.638827008258517f,0.01767600797818858f,0.9760338092590573f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+{8.643427056323702f,0.01767101608918864f,2.1154838825012448f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+{9.786727112781222f,0.01767101608918864f,3.337053897454858f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+{13.401026886951144f,0.01767101608918864f,3.337053897454858f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+{12.508227509509737f,0.01767101608918864f,0.4710028792167904f,-0.23501329503049465f,0.0f,-0.019548737166854124f,0.0f,0.23582500219345093f,0.0f,0.019548737166854124f,0.0f,-0.23501329503049465f},
+};
+constexpr Clip skyPan={6396,325,10.8f};
+constexpr Clip skyIdle={6721,859,28.6f};
+constexpr Clip skyFly={7580,562,18.7f};
+}

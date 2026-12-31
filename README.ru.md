@@ -1,6 +1,6 @@
 # Cardputer ADV · Порты для BinDeck
 
-[English](README.md) · **Русский** · [Магазин игр](store/README.ru.md)
+[English](README.md) · **Русский** · [Магазин игр](store/README.ru.md) · [Исходники портов](ports/) · [Скачать RAM BIN](https://github.com/sanekaleskandrov/Cardputer-Ports/releases/tag/v0.2.0)
 
 Коллекция проектов для **M5Stack Cardputer ADV / ESP32-S3**. Игры запускаются
 из оперативной памяти и читают большие файлы с microSD в формате FAT32.
