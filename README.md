@@ -12,7 +12,7 @@ from RAM and stream larger files from a FAT32 microSD.
 
 | Home screen · Pizzeria Simulator | Applications · 2 |
 |---|---|
-| [![Pizzeria Simulator on the DeckDuo home screen](store/screens/ffps-home.png)](store/v2/games/FFPS/) | [![Browser, Telegram and TikTok](store/v2/apps/screens/apps.png)](store/v2/apps/) |
+| [![Pizzeria Simulator on the DeckDuo home screen](store/screens/ffps-home.png)](store/v2/games/FFPS/) | [![Telegram with test messages](store/v2/apps/screens/telegram.png)](store/v2/apps/) |
 | **Game Store** | **Remote Play** |
 | [![Browse the store](store/screens/store.png)](store/) | [![Connect to a Windows game](screens/deckduo/remote.png)](https://sanekaleskandrov.github.io/remote-play/) |
 

@@ -12,7 +12,7 @@
 
 | Главное меню · Pizzeria Simulator | Приложения · 2 |
 |---|---|
-| [![Pizzeria Simulator в меню DeckDuo](store/screens/ffps-home.png)](store/v2/games/FFPS/) | [![Браузер, Telegram и TikTok](store/v2/apps/screens/apps.png)](store/v2/apps/) |
+| [![Pizzeria Simulator в меню DeckDuo](store/screens/ffps-home.png)](store/v2/games/FFPS/) | [![Telegram с тестовыми сообщениями](store/v2/apps/screens/telegram.png)](store/v2/apps/) |
 | **Магазин игр** | **Remote Play** |
 | [![Каталог магазина](store/screens/store-ru.png)](store/README.ru.md) | [![Подключение к ПК](screens/deckduo/remote-ru.png)](https://sanekaleskandrov.github.io/ru/remote-play/) |
 
