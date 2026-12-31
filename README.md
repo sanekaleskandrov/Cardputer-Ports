@@ -10,13 +10,13 @@ from RAM and stream larger files from a FAT32 microSD.
 
 ## DeckDuo firmware for M5Stack Cardputer ADV
 
-| Home screen | W/S to select · Enter to launch |
+| Home screen · Pizzeria Simulator | Applications · 2 |
 |---|---|
-| [![DeckDuo firmware menu](screens/deckduo/deckduo.png)](https://sanekaleskandrov.github.io/) | [![Selecting Vice City](screens/deckduo/home-vc.png)](https://sanekaleskandrov.github.io/screenshots/) |
+| [![Pizzeria Simulator on the DeckDuo home screen](store/screens/ffps-home.png)](store/v2/games/FFPS/) | [![Browser, Telegram and TikTok](store/v2/apps/screens/apps.png)](store/v2/apps/) |
 | **Game Store** | **Remote Play** |
 | [![Browse the store](store/screens/store.png)](store/) | [![Connect to a Windows game](screens/deckduo/remote.png)](https://sanekaleskandrov.github.io/remote-play/) |
 
-Desktop renders of [DeckDuo 0.2.0 beta 1](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1). [Remote Play tab](screens/deckduo/remote-home.png) · [Interactive gallery](https://sanekaleskandrov.github.io/screenshots/)
+Desktop renders. [DeckDuo 0.2.0 beta 18 channel](store/v2/apps/) · [Remote Play tab](screens/deckduo/remote-home.png) · [Screenshot gallery](https://sanekaleskandrov.github.io/screenshots/)
 
 ## Game gallery
 
@@ -35,14 +35,18 @@ Select a game to see its screenshots, controls and build notes.
 
 ## Game Store
 
-[Signal Grid, SA-STATE, VC3D, BRM, Wheelie Challenge, FR Legends, Geometry Dash and POSTAL Plus](store/) support automatic official updates
-and data installation. SA-STATE, VC3D and BRM data is downloaded from GitHub;
-DeckData can also serve it from local archives. [Publish a game from a fork](store/COMMUNITY.md).
+The [live catalogue](store/v2/live/catalog-data.txt) includes 23 games, with
+[Pizzeria Simulator](store/v2/games/FFPS/), [The Long Drive](store/v2/games/LONGDRIV/),
+[Terraria](store/v2/games/TERRARIA/) and [Stardew Valley](store/v2/games/STARDEW/)
+among the recent additions. Press **4 → R** in DeckDuo to refresh. The store
+downloads game data and checks for updates to recognised builds.
+[Installation and screenshots](store/) · [Publish a game from a fork](store/COMMUNITY.md).
 [Original BR source](BR-ADV/) · [Earlier Grove Street demo](SA-ADV/)
 
 ## What to build
 
-These are source snapshots, **not bundled games**. The project-specific
+The source directories are snapshots of the ports. Install the store editions
+with their data through the [Game Store](store/). The project-specific
 notes describe original local installations and may refer to images, SD
 packages and generated headers that are not in Git. Supply the original
 data locally. Review paths and toolchain versions before running the build

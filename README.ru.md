@@ -10,13 +10,13 @@
 
 ## Прошивка DeckDuo для M5Stack Cardputer ADV
 
-| Главное меню | W/S — выбор игры · Enter — запуск |
+| Главное меню · Pizzeria Simulator | Приложения · 2 |
 |---|---|
-| [![Меню прошивки DeckDuo](screens/deckduo/home-ru.png)](https://sanekaleskandrov.github.io/ru/) | [![Выбор Vice City](screens/deckduo/ru-home-vc.png)](https://sanekaleskandrov.github.io/ru/screenshots/) |
+| [![Pizzeria Simulator в меню DeckDuo](store/screens/ffps-home.png)](store/v2/games/FFPS/) | [![Браузер, Telegram и TikTok](store/v2/apps/screens/apps.png)](store/v2/apps/) |
 | **Магазин игр** | **Remote Play** |
 | [![Каталог магазина](store/screens/store-ru.png)](store/README.ru.md) | [![Подключение к ПК](screens/deckduo/remote-ru.png)](https://sanekaleskandrov.github.io/ru/remote-play/) |
 
-Кадры [DeckDuo 0.2.0 beta 1](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1) на ПК. [Вкладка «ПК»](screens/deckduo/remote-home.png) · [Интерактивная галерея](https://sanekaleskandrov.github.io/ru/screenshots/)
+Рендеры на ПК. [Канал DeckDuo 0.2.0 beta 18](store/v2/apps/) · [Вкладка «ПК»](screens/deckduo/remote-home.png) · [Галерея скриншотов](https://sanekaleskandrov.github.io/ru/screenshots/)
 
 ## Галерея игр
 
@@ -35,11 +35,12 @@
 
 ## Магазин игр
 
-В [каталоге DeckDuo beta 5](store/README.ru.md) доступны Signal Grid, SA-STATE, VC3D, BRM,
-Wheelie Challenge, FR Legends, Geometry Dash и [POSTAL Plus](store/README.ru.md#postal-plus). Нажми **4**, выбери игру и дважды нажми **Enter**.
-Магазин автоматически обновляет известные официальные сборки и скачивает
-файлы вместе с приложением. Данные SA-STATE, VC3D и BRM магазин скачивает
-с GitHub; через DeckData их можно передать и с ПК. [Как добавить игру через форк](store/COMMUNITY.ru.md).
+В [актуальном каталоге](store/v2/live/catalog-data.txt) 23 игры. Среди новых:
+[Pizzeria Simulator](store/v2/games/FFPS/), [The Long Drive](store/v2/games/LONGDRIV/),
+[Terraria](store/v2/games/TERRARIA/) и [Stardew Valley](store/v2/games/STARDEW/).
+Нажми **4 → R**, выбери игру клавишами **W/S** и дважды нажми **Enter**.
+Магазин скачивает ресурсы и автоматически обновляет распознанные сборки.
+[Установка и скриншоты](store/README.ru.md) · [Добавить игру через форк](store/COMMUNITY.ru.md).
 Предыдущие версии:
 [Buckshot Roulette](BR-ADV/README.ru.md) и [демо Grove Street](SA-ADV/README.ru.md).
 

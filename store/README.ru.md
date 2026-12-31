@@ -4,19 +4,31 @@
 
 **Одна установка для программы и ресурсов.** Магазин получает образ и список
 файлов с GitHub, загружает текстуры, модели и эффекты, проверяет их на карте
-и только потом ставит игру. [DeckDuo 0.2.0 beta 6](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.6)
-получает новые игры, значки, фоны и скриншоты с GitHub без обновления прошивки.
+и только потом ставит игру. Новые игры, значки, фоны и скриншоты
+появляются без обновления прошивки.
 [Как добавить игру в репозиторий](LIVE.ru.md) · [Каталог](v2/live/catalog-data.txt) ·
 [Скачать доступные файлы](https://sanekaleskandrov.github.io/ru/games/#downloads)
 
-| Каталог | Карточка игры |
+| Каталог · 23 игры | Pizzeria Simulator |
 |---|---|
-| ![Восемь игр в магазине](screens/store-ru.png) | ![Установка GTA SA](screens/sa-ru.png) |
+| ![Актуальный каталог](screens/store-ru.png) | [![Карточка Pizzeria Simulator](screens/ffps-store.png)](v2/games/FFPS/) |
 | **Vice City** | **Загрузка ресурсов** |
-| [![Все файлы VC3D](screens/vice.png)](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) | ![Ход передачи](screens/downloading.png) |
+| [![Все файлы VC3D](screens/vice.png)](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) | ![Скорость и оставшееся время автообновления](screens/update-progress.png) |
 
 Кадры тестовой сборки DeckDuo на ПК. Нужна версия с кнопкой **4** и карта
 microSD FAT32. Отдельная программа `BD-EN.bin` работает без магазина.
+
+## Недавние игры
+
+| [Pizzeria Simulator](v2/games/FFPS/) | [The Long Drive](v2/games/LONGDRIV/) | [Terraria](v2/games/TERRARIA/) |
+|---|---|---|
+| [![План пиццерии](v2/games/FFPS/1.png)](v2/games/FFPS/) | [![Поездка по пустыне](v2/games/LONGDRIV/1.png)](v2/games/LONGDRIV/) | [![Строительство домика](v2/games/TERRARIA/2.png)](v2/games/TERRARIA/) |
+| **[Stardew Valley](v2/games/STARDEW/)** | **[Plants vs. Zombies](v2/games/PVZ/)** | **[Granny](v2/games/GRANNY/)** |
+| [![Весенний урожай](v2/games/STARDEW/1.png)](v2/games/STARDEW/) | [![Оборона лужайки](v2/games/PVZ/1.png)](v2/games/PVZ/) | [![Встреча в коридоре](v2/games/GRANNY/1.png)](v2/games/GRANNY/) |
+| **[Five Nights at Freddy’s](v2/games/FNAF/)** | **[FNAF 3](v2/games/FNAF3/)** | **[Ultimate Custom Night](v2/games/UCN/)** |
+| [![Камера сцены](v2/games/FNAF/1.png)](v2/games/FNAF/) | [![Шахта вентиляции](v2/games/FNAF3/2.png)](v2/games/FNAF3/) | [![Выбор персонажей](v2/games/UCN/1.png)](v2/games/UCN/) |
+
+[Главное меню, карточки игр и геймплей](https://sanekaleskandrov.github.io/ru/screenshots/#game-ffps)
 
 ## Установка без ПК
 

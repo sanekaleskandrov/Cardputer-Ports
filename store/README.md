@@ -4,23 +4,34 @@
 
 **Install a game and its data together.** DeckDuo gets the RAM application
 and manifest from GitHub, fetches the listed textures, models and effects,
-and verifies the files on microSD before activating the game.
-[DeckDuo 0.2.0 beta 6](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.6)
-discovers games, icons, backgrounds and screenshots from GitHub without a firmware update.
+and verifies the files on microSD before activating the game. New games,
+icons, backgrounds and screenshots appear without a firmware update.
 [Add a game](LIVE.md) · [Catalogue](v2/live/catalog-data.txt) ·
 [Download available files](https://sanekaleskandrov.github.io/games/#downloads)
 
-| Catalogue | Signal Grid |
+| Catalogue · 23 games | Pizzeria Simulator |
 |---|---|
-| ![Browse the store](screens/store.png) | ![Puzzle details](screens/install.png) |
+| ![Browse the current store](screens/store.png) | [![Pizzeria Simulator installation card](screens/ffps-store.png)](v2/games/FFPS/) |
 | **San Andreas** | **Vice City** |
 | [![SA-STATE](screens/san-andreas.png)](../SA-State/) | [![VC3D](screens/vice.png)](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV) |
 | **Buckshot Roulette 3D** | **Downloading assets** |
-| [![BRM](screens/roulette.png)](../BR3D-ADV/) | ![File progress](screens/downloading.png) |
+| [![BRM](screens/roulette.png)](../BR3D-ADV/) | ![Automatic update with speed and ETA](screens/update-progress.png) |
 
 These are desktop renders of the DeckDuo development build. You need the
 firmware with the **4 Store** tab and a FAT32 microSD. The standalone
 `BD-EN.bin` library does not include Wi-Fi.
+
+## Recent additions
+
+| [Pizzeria Simulator](v2/games/FFPS/) | [The Long Drive](v2/games/LONGDRIV/) | [Terraria](v2/games/TERRARIA/) |
+|---|---|---|
+| [![Pizzeria floor plan](v2/games/FFPS/1.png)](v2/games/FFPS/) | [![Driving in the desert](v2/games/LONGDRIV/1.png)](v2/games/LONGDRIV/) | [![Building a cabin](v2/games/TERRARIA/2.png)](v2/games/TERRARIA/) |
+| **[Stardew Valley](v2/games/STARDEW/)** | **[Plants vs. Zombies](v2/games/PVZ/)** | **[Granny](v2/games/GRANNY/)** |
+| [![Spring harvest](v2/games/STARDEW/1.png)](v2/games/STARDEW/) | [![Lawn defense](v2/games/PVZ/1.png)](v2/games/PVZ/) | [![Hallway encounter](v2/games/GRANNY/1.png)](v2/games/GRANNY/) |
+| **[Five Nights at Freddy’s](v2/games/FNAF/)** | **[FNAF 3](v2/games/FNAF3/)** | **[Ultimate Custom Night](v2/games/UCN/)** |
+| [![Stage camera](v2/games/FNAF/1.png)](v2/games/FNAF/) | [![Vent camera](v2/games/FNAF3/2.png)](v2/games/FNAF3/) | [![Character grid](v2/games/UCN/1.png)](v2/games/UCN/) |
+
+[Home screen, store cards and gameplay gallery](https://sanekaleskandrov.github.io/screenshots/#game-ffps)
 
 ## Install without a PC
 
