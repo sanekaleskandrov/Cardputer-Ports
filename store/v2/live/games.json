@@ -24,6 +24,18 @@
     "sha": "5cd7eb04136b447c3ed918d6c181519de4106b364aacbaa2d5ff9e7979412fe6"
   },
   {
+    "id": "FFPS",
+    "title": "Pizzeria Simulator",
+    "sd": "",
+    "shots": [
+      1,
+      2,
+      3
+    ],
+    "cover": true,
+    "sha": "ff3e3f9d453769f632853f3104e12edd7d8c9954b75ebe5405362e159e2bb984"
+  },
+  {
     "id": "FNAF",
     "title": "Five Nights at Freddy's",
     "sd": "",
